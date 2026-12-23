@@ -1,0 +1,105 @@
+[   0.00-   1.96] Bonjour à tous, Guillaume de LLM Monitor.
+[   2.38-   6.58] Le sujet du jour, ChatGPT, ce que vos clients lui demandent vraiment et comment le savoir.
+[   6.82-  11.66] Pendant 20 ans, le SEO, le marketing digital, reposait surtout sur un confort absolu.
+[  11.74-  15.92] On savait exactement ce que nos clients tapaient dans Google, quasiment à la virgule près.
+[  16.04-  18.70] Quand vous lancez le suivi de votre marque sur une plateforme comme LLM Monitor,
+[  19.14-  22.94] la toute première question qui bloque tout le monde, c'est « Quelle prompte je dois suivre ? »
+[  22.94-  25.18] « Quelles sont les questions que mes clients postent aux IA ? »
+[  25.18-  29.42] Soyons très clairs dès le départ, personne n'a accès à l'intégralité des conversations privées sur ChatGPT.
+[  29.42-  31.28] Si un prestataire vous promet ça, fuyez.
+[  31.36-  34.40] En revanche, en croisant les bonnes sources techniques et terrains,
+[  34.48-  37.62] on arrive à reconstituer ces questions avec une précision redoutable.
+[  37.96-  40.44] Voici les 4 méthodes qui fonctionnent vraiment aujourd'hui.
+[  41.24-  42.48] D'abord, un piège à éviter.
+[  42.80-  47.16] Oubliez tout de suite votre fichier traditionnel de mots-clés SEO pour coller tel quel dans vos tests IA.
+[  47.22-  49.62] Sur Google, on parle comme des robots. En 3 mots.
+[  49.98-  51.48] Meilleur, CRM, PME.
+[  51.60-  55.40] Face à Cloud ou ChatGPT, l'utilisateur rédige une vraie demande de conseil.
+[  55.48-  56.74] De 20 à 50 mots.
+[  56.80-  59.24] Il pose son rôle, son problème, ses contraintes.
+[  59.42-  63.96] Ça donne « Je dirige une PME, on est 30 et notre outil actuel est devenu trop complexe.
+[  64.00-  67.38] Quel CRM simple me conseilles-tu pour environ 50 euros par mois ? »
+[  67.38-  69.26] Même sur Google, avec les AI Overviews,
+[  69.28-  72.68] ce sont les questions complètes et précises qui déclenchent le plus de réponses génératives.
+[  72.84-  76.68] Faut donc arrêter de chercher des mots-clés isolés et commencer à traquer les contextes d'achat.
+[  76.80-  80.32] Première méthode, regardez ce que l'IA cherche elle-même sur le web en coulisses.
+[  80.54-  82.86] Quand un client va poser une question à ChatGPT ou Gemini,
+[  83.04-  85.76] l'IA ne cherche pas toute la phrase sur un moteur de recherche.
+[  85.96-  88.92] Elle découpe la demande en 4 ou 5 petites sous-requêtes.
+[  89.42-  92.44] Ciblées pour vérifier les comparatifs, les prix, les avis.
+[  92.54-  94.18] C'est ce qu'on appelle le « Query Fanout ».
+[  94.18-  98.74] Sur LLM Monitor, vous voyez d'ailleurs directement ces sous-requêtes générées par l'IA et les sources utilisées.
+[  98.78- 102.52] Et pour voir gratuitement celles qui touchent déjà votre site, vous avez deux outils officiels.
+[ 102.66- 104.40] Le premier, Bing Webmaster Tools.
+[ 104.54- 110.76] Alors oui, Bing, 5% de part de marché, mais avec l'onglet AI Performance, vous avez entre les mains une pépite.
+[ 111.06- 113.22] Microsoft y affiche les « Grinding Queries »,
+[ 113.22- 116.94] c'est-à-dire les sous-requêtes exécutées par l'IA quand elle cite votre propre site.
+[ 117.08- 119.20] Et même si ChatGPT combine aujourd'hui son propre index,
+[ 119.42- 120.76] l'index de Google, celui de Bing,
+[ 120.88- 123.78] Bing reste une source intéressante pour jouer le rôle de proxy, de radar,
+[ 123.90- 126.04] pour voir sur quels sujets les IA viennent vous chercher.
+[ 126.20- 129.88] Le second, bien sûr, la Search Console de Google, avec son rapport IA génératif.
+[ 130.00- 131.72] Là, Google ne donne pas le prompt exact,
+[ 131.90- 136.04] mais il montre quelles pages de votre site remontent dans les AI Overviews et le mode IA.
+[ 136.08- 139.56] En regardant vos meilleures pages, vous voyez tout de suite les sujets chauds chez vos prospects.
+[ 140.02- 143.54] Deuxième question clé, comment savoir quel sujet pèse le plus lourd en volume ?
+[ 143.54- 147.62] Certains outils vendent très cher des prompts volumes, basés sur des panels navigateurs.
+[ 147.64- 149.24] Mais en vrai, comment deux personnes,
+[ 149.42- 151.38] peuvent-elles formuler deux fois la même question ?
+[ 151.38- 152.10] Ce n'est pas possible.
+[ 152.24- 153.76] Ce qu'il faut mesurer, c'est le poids du sujet.
+[ 153.86- 155.74] Et vous avez plusieurs astuces gratuites pour ça.
+[ 155.84- 157.52] La première, toujours, Bing Webmaster Tools.
+[ 157.70- 161.14] Vous avez dorénavant à disposition un outil en bêta nommé Topic Portfolio.
+[ 161.24- 164.06] Il n'est pas encore accessible à tout le monde, mais devrait l'être très prochainement.
+[ 164.14- 166.26] On a pu y accéder et c'est vraiment une pépite.
+[ 166.38- 169.70] Il vous permet de voir les volumes de recherche liés à vos thèmes de prédilection,
+[ 169.84- 171.54] votre part de citation sur ces thèmes,
+[ 171.60- 175.32] mais également et surtout, vous propose des prompts associés à vos thèmes
+[ 175.32- 177.88] que vous ne ciblez pas encore, ainsi que leur volume de recherche.
+[ 178.12- 179.36] La seconde, c'est un...
+[ 179.42- 181.24] Un simple filtre dans Google Search Console.
+[ 181.42- 185.02] Avec l'habitude de ChatGPT, les gens tapent de plus en plus de vraies phrases dans Google.
+[ 185.20- 187.98] Vous n'avez qu'à filtrer sur les requêtes de plus de 35 caractères
+[ 187.98- 191.82] et vous récupérez les vraies questions longues sur votre marché, triées par impression réelle.
+[ 191.92- 194.24] La troisième, un peu plus technique, ce sont vos logs.
+[ 194.34- 195.58] Log Server ou Cloudflare.
+[ 195.74- 198.74] Regardez combien de fois les robots IA de recherche en direct viennent lire vos pages.
+[ 198.92- 202.90] Si Claude vient lire tel guide 500 fois dans le mois contre 10 pour celui-ci,
+[ 202.96- 204.64] vous savez exactement ce que vos clients lui demandent.
+[ 204.72- 207.60] Allez écouter là où vos clients s'expriment déjà, comme dans ChatGPT.
+[ 207.68- 209.28] D'abord, voyez ce qu'il dit sur...
+[ 209.28- 211.56] Reddit, les forums métiers, les sites d'avis,
+[ 211.58- 213.52] ou même encore dans les questions liées de Perplexity.
+[ 213.90- 218.14] Perplexity propose en effet pour chaque question, les questions connexes que posent les utilisateurs.
+[ 218.26- 221.54] Ensuite, chez vous en interne, regardez les transcriptions de vos appels commerciaux,
+[ 221.56- 223.22] les tickets supports, l'historique de votre chatbot.
+[ 223.50- 226.98] Une objection, un comparatif que vos commerciaux entendent 3 fois par semaine,
+[ 227.02- 230.76] généralement c'est ce que se pose comme question également sur ChatGPT, vos utilisateurs.
+[ 231.00- 233.50] Maintenant, comment on organise tout ça proprement ?
+[ 233.50- 235.98] Alors, inutile d'aller empiler 2000 questions au hasard.
+[ 236.06- 238.52] Visez 50 à 150 promptes stratégiques.
+[ 239.28- 241.92] Il faut savoir qui parle, le persona, et où il en est dans sa réflexion.
+[ 241.94- 243.18] Le persona, ça change tout.
+[ 243.24- 247.64] Si un directeur financier et un responsable opérationnel posent une question à ChatGPT,
+[ 247.70- 250.06] la même question, les recommandations ne seront pas les mêmes.
+[ 250.18- 252.12] Pour chaque persona, décliner 3 niveaux de questions.
+[ 252.44- 254.44] Premier, le besoin pur, sensité de marque.
+[ 254.58- 258.58] Quelle solution choisir pour automatiser tel process ou tel autre pour une équipe de 20 personnes ?
+[ 258.58- 260.42] Deuxième point, la sélection sur critères.
+[ 260.54- 263.42] Quels sont les outils les plus fiables pour tel usage et tel budget ?
+[ 263.42- 265.20] Et enfin, la confrontation directe.
+[ 265.22- 266.90] Que vaut telle marque par rapport à telle autre ?
+[ 266.90- 269.16] Ensuite, comme il n'y a de réponse jamais deux fois exactement,
+[ 269.28- 271.80] ce que va faire LLM Monitor, c'est répéter ses conversations
+[ 271.80- 274.22] pour lisser l'aléatoire et filtrer le bruit
+[ 274.22- 276.44] et mesurer votre vraie part de voix face aux concurrents.
+[ 276.44- 278.22] Voilà, avec ces quelques conseils,
+[ 278.24- 280.58] vous savez maintenant exactement comment démarrer votre monitoring
+[ 280.58- 282.30] et où se joue votre visibilité.
+[ 282.38- 285.34] Si vous voulez voir où se situe votre marque aujourd'hui face à vos concurrents
+[ 285.34- 286.82] sur ChatGPT, Gemini ou Cloud,
+[ 286.94- 290.00] je vous mets le lien vers LLM Monitor juste en dessous en description.
+[ 290.26- 292.78] Et dites-moi en commentaire quelle a été votre plus grosse surprise
+[ 292.78- 294.38] en testant votre marque dans une IA.
+[ 294.40- 295.18] A très vite !

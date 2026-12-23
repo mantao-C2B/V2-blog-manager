@@ -1,0 +1,801 @@
+{
+ "version": 2,
+ "id": "s05",
+ "name": "Le filtre Search Console",
+ "title": "2 astuces Search Console pour l'ère de ChatGPT",
+ "canvas": {
+  "w": 1080,
+  "h": 1920,
+  "fps": 30
+ },
+ "footage": {
+  "t0": 126.09,
+  "t1": 192.87,
+  "w": 1440,
+  "h": 1920
+ },
+ "segments": [
+  {
+   "in": 179.39,
+   "out": 181.47,
+   "zoom": 1.0,
+   "push": 0.02,
+   "fx": 50.0,
+   "fy": 45.9,
+   "dx": 0
+  },
+  {
+   "in": 181.47,
+   "out": 185.33,
+   "zoom": 1.14,
+   "push": 0.025,
+   "fx": 50.0,
+   "fy": 30.2,
+   "dx": 0
+  },
+  {
+   "in": 185.33,
+   "out": 190.83,
+   "zoom": 1.0,
+   "push": 0.035,
+   "fx": 50.0,
+   "fy": 40.5,
+   "dx": 0
+  },
+  {
+   "in": 190.83,
+   "out": 191.87,
+   "zoom": 1.08,
+   "push": 0.015,
+   "fx": 50.0,
+   "fy": 46.9,
+   "dx": 0
+  },
+  {
+   "in": 127.09,
+   "out": 136.06,
+   "zoom": 1.14,
+   "push": 0.025,
+   "fx": 50.0,
+   "fy": 32.0,
+   "dx": 0
+  },
+  {
+   "in": 136.06,
+   "out": 139.71,
+   "zoom": 1.0,
+   "push": 0.035,
+   "fx": 50.0,
+   "fy": 32.0,
+   "dx": 0
+  }
+ ],
+ "captions": [
+  {
+   "start": 179.42,
+   "end": 180.36,
+   "words": [
+    {
+     "w": "Un",
+     "t": 179.42,
+     "hl": false
+    },
+    {
+     "w": "simple",
+     "t": 179.42,
+     "hl": false
+    },
+    {
+     "w": "filtre",
+     "t": 179.72,
+     "hl": false
+    },
+    {
+     "w": "dans",
+     "t": 180.14,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 180.36,
+   "end": 181.42,
+   "words": [
+    {
+     "w": "Google",
+     "t": 180.36,
+     "hl": true
+    },
+    {
+     "w": "Search",
+     "t": 180.54,
+     "hl": true
+    },
+    {
+     "w": "Console",
+     "t": 180.96,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "start": 181.42,
+   "end": 181.94,
+   "words": [
+    {
+     "w": "Avec",
+     "t": 181.42,
+     "hl": false
+    },
+    {
+     "w": "l'habitude",
+     "t": 181.6,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 181.94,
+   "end": 182.68,
+   "words": [
+    {
+     "w": "de",
+     "t": 181.94,
+     "hl": false
+    },
+    {
+     "w": "ChatGPT",
+     "t": 182.12,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "start": 182.68,
+   "end": 183.4,
+   "words": [
+    {
+     "w": "les",
+     "t": 182.68,
+     "hl": false
+    },
+    {
+     "w": "gens",
+     "t": 182.88,
+     "hl": false
+    },
+    {
+     "w": "tapent",
+     "t": 183.08,
+     "hl": false
+    },
+    {
+     "w": "de",
+     "t": 183.36,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 183.4,
+   "end": 184.48,
+   "words": [
+    {
+     "w": "plus",
+     "t": 183.4,
+     "hl": false
+    },
+    {
+     "w": "en",
+     "t": 183.54,
+     "hl": false
+    },
+    {
+     "w": "plus",
+     "t": 183.64,
+     "hl": false
+    },
+    {
+     "w": "de",
+     "t": 183.84,
+     "hl": false
+    },
+    {
+     "w": "vraies",
+     "t": 184.1,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 184.48,
+   "end": 185.2,
+   "words": [
+    {
+     "w": "phrases",
+     "t": 184.48,
+     "hl": false
+    },
+    {
+     "w": "dans",
+     "t": 184.66,
+     "hl": false
+    },
+    {
+     "w": "Google",
+     "t": 184.82,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 185.2,
+   "end": 186.04,
+   "words": [
+    {
+     "w": "Vous",
+     "t": 185.2,
+     "hl": false
+    },
+    {
+     "w": "n'avez",
+     "t": 185.42,
+     "hl": false
+    },
+    {
+     "w": "qu'à",
+     "t": 185.52,
+     "hl": false
+    },
+    {
+     "w": "filtrer",
+     "t": 185.7,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 186.04,
+   "end": 186.96,
+   "words": [
+    {
+     "w": "sur",
+     "t": 186.04,
+     "hl": false
+    },
+    {
+     "w": "les",
+     "t": 186.52,
+     "hl": false
+    },
+    {
+     "w": "requêtes",
+     "t": 186.72,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 186.96,
+   "end": 187.98,
+   "words": [
+    {
+     "w": "de",
+     "t": 186.96,
+     "hl": false
+    },
+    {
+     "w": "plus",
+     "t": 187.08,
+     "hl": false
+    },
+    {
+     "w": "de",
+     "t": 187.16,
+     "hl": false
+    },
+    {
+     "w": "35",
+     "t": 187.24,
+     "hl": true
+    },
+    {
+     "w": "caractères",
+     "t": 187.5,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "start": 187.98,
+   "end": 188.68,
+   "words": [
+    {
+     "w": "et",
+     "t": 187.98,
+     "hl": false
+    },
+    {
+     "w": "vous",
+     "t": 188.14,
+     "hl": false
+    },
+    {
+     "w": "récupérez",
+     "t": 188.26,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 188.68,
+   "end": 189.34,
+   "words": [
+    {
+     "w": "les",
+     "t": 188.68,
+     "hl": false
+    },
+    {
+     "w": "vraies",
+     "t": 188.84,
+     "hl": false
+    },
+    {
+     "w": "questions",
+     "t": 189.08,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 189.34,
+   "end": 190.76,
+   "words": [
+    {
+     "w": "longues",
+     "t": 189.34,
+     "hl": false
+    },
+    {
+     "w": "sur",
+     "t": 189.92,
+     "hl": false
+    },
+    {
+     "w": "votre",
+     "t": 190.18,
+     "hl": false
+    },
+    {
+     "w": "marché",
+     "t": 190.34,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 190.76,
+   "end": 191.42,
+   "words": [
+    {
+     "w": "triées",
+     "t": 190.76,
+     "hl": false
+    },
+    {
+     "w": "par",
+     "t": 191.06,
+     "hl": false
+    },
+    {
+     "w": "impressions",
+     "t": 191.18,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 191.42,
+   "end": 191.87,
+   "words": [
+    {
+     "w": "réelles",
+     "t": 191.42,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 127.1,
+   "end": 127.68,
+   "words": [
+    {
+     "w": "La",
+     "t": 127.1,
+     "hl": false
+    },
+    {
+     "w": "Search",
+     "t": 127.22,
+     "hl": true
+    },
+    {
+     "w": "Console",
+     "t": 127.46,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "start": 127.68,
+   "end": 128.26,
+   "words": [
+    {
+     "w": "de",
+     "t": 127.68,
+     "hl": false
+    },
+    {
+     "w": "Google",
+     "t": 127.94,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 128.26,
+   "end": 129.1,
+   "words": [
+    {
+     "w": "avec",
+     "t": 128.26,
+     "hl": false
+    },
+    {
+     "w": "son",
+     "t": 128.72,
+     "hl": false
+    },
+    {
+     "w": "rapport",
+     "t": 128.88,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 129.1,
+   "end": 130.0,
+   "words": [
+    {
+     "w": "IA",
+     "t": 129.1,
+     "hl": false
+    },
+    {
+     "w": "génératif",
+     "t": 129.4,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "start": 130.0,
+   "end": 131.08,
+   "words": [
+    {
+     "w": "Là",
+     "t": 130.0,
+     "hl": false
+    },
+    {
+     "w": "Google",
+     "t": 130.32,
+     "hl": false
+    },
+    {
+     "w": "ne",
+     "t": 130.54,
+     "hl": false
+    },
+    {
+     "w": "donne",
+     "t": 130.88,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 131.08,
+   "end": 131.9,
+   "words": [
+    {
+     "w": "pas",
+     "t": 131.08,
+     "hl": false
+    },
+    {
+     "w": "le",
+     "t": 131.28,
+     "hl": false
+    },
+    {
+     "w": "prompt",
+     "t": 131.38,
+     "hl": true
+    },
+    {
+     "w": "exact",
+     "t": 131.54,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 131.9,
+   "end": 132.74,
+   "words": [
+    {
+     "w": "mais",
+     "t": 131.9,
+     "hl": false
+    },
+    {
+     "w": "il",
+     "t": 132.12,
+     "hl": false
+    },
+    {
+     "w": "montre",
+     "t": 132.3,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 132.74,
+   "end": 133.3,
+   "words": [
+    {
+     "w": "quelles",
+     "t": 132.74,
+     "hl": false
+    },
+    {
+     "w": "pages",
+     "t": 133.06,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 133.3,
+   "end": 134.42,
+   "words": [
+    {
+     "w": "de",
+     "t": 133.3,
+     "hl": false
+    },
+    {
+     "w": "votre",
+     "t": 133.58,
+     "hl": false
+    },
+    {
+     "w": "site",
+     "t": 133.7,
+     "hl": false
+    },
+    {
+     "w": "remontent",
+     "t": 133.98,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 134.42,
+   "end": 135.4,
+   "words": [
+    {
+     "w": "dans",
+     "t": 134.42,
+     "hl": false
+    },
+    {
+     "w": "les",
+     "t": 134.56,
+     "hl": false
+    },
+    {
+     "w": "AI",
+     "t": 134.68,
+     "hl": true
+    },
+    {
+     "w": "Overviews",
+     "t": 134.84,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "start": 135.4,
+   "end": 136.08,
+   "words": [
+    {
+     "w": "et",
+     "t": 135.4,
+     "hl": false
+    },
+    {
+     "w": "le",
+     "t": 135.48,
+     "hl": false
+    },
+    {
+     "w": "mode",
+     "t": 135.64,
+     "hl": false
+    },
+    {
+     "w": "IA",
+     "t": 135.82,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 136.08,
+   "end": 136.58,
+   "words": [
+    {
+     "w": "En",
+     "t": 136.08,
+     "hl": false
+    },
+    {
+     "w": "regardant",
+     "t": 136.16,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 136.58,
+   "end": 137.26,
+   "words": [
+    {
+     "w": "vos",
+     "t": 136.58,
+     "hl": false
+    },
+    {
+     "w": "meilleures",
+     "t": 136.66,
+     "hl": false
+    },
+    {
+     "w": "pages",
+     "t": 136.92,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 137.26,
+   "end": 138.06,
+   "words": [
+    {
+     "w": "vous",
+     "t": 137.26,
+     "hl": false
+    },
+    {
+     "w": "voyez",
+     "t": 137.42,
+     "hl": false
+    },
+    {
+     "w": "tout",
+     "t": 137.66,
+     "hl": false
+    },
+    {
+     "w": "de",
+     "t": 137.78,
+     "hl": false
+    },
+    {
+     "w": "suite",
+     "t": 137.9,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 138.06,
+   "end": 139.04,
+   "words": [
+    {
+     "w": "les",
+     "t": 138.06,
+     "hl": false
+    },
+    {
+     "w": "sujets",
+     "t": 138.3,
+     "hl": true
+    },
+    {
+     "w": "chauds",
+     "t": 138.54,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "start": 139.04,
+   "end": 139.71,
+   "words": [
+    {
+     "w": "chez",
+     "t": 139.04,
+     "hl": false
+    },
+    {
+     "w": "vos",
+     "t": 139.14,
+     "hl": false
+    },
+    {
+     "w": "prospects",
+     "t": 139.3,
+     "hl": false
+    }
+   ]
+  }
+ ],
+ "style": {
+  "captions": "surlignage",
+  "size": 66,
+  "x": 0.5,
+  "y": 0.755,
+  "green": "#2EBE9B",
+  "box": "#117D67",
+  "maxw": 860
+ },
+ "hook": {
+  "enabled": true,
+  "text": "Le filtre Search Console\n*à activer* tout de suite",
+  "start": 0.0,
+  "end": 3.4,
+  "x": 0.5,
+  "y": 0.2,
+  "size": 60
+ },
+ "logo": {
+  "enabled": true,
+  "x": 0.5,
+  "y": 0.072,
+  "scale": 1.0
+ },
+ "thumb": {
+  "text": "Le filtre des\n*35 caractères*",
+  "t": 180.43,
+  "blur": 9,
+  "dim": 0.5,
+  "x": 0.5,
+  "y": 0.5,
+  "size": 118
+ },
+ "outro": {
+  "enabled": true,
+  "duration": 2.5
+ },
+ "audio": {
+  "xfade": 0.12
+ }
+}

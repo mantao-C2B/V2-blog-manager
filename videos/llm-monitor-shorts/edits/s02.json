@@ -1,0 +1,838 @@
+{
+ "version": 2,
+ "id": "s02",
+ "name": "Le piège des mots-clés SEO",
+ "title": "Le piège des mots-clés SEO sur ChatGPT",
+ "canvas": {
+  "w": 1080,
+  "h": 1920,
+  "fps": 30
+ },
+ "footage": {
+  "t0": 40.81,
+  "t1": 77.74,
+  "w": 1440,
+  "h": 1920
+ },
+ "segments": [
+  {
+   "in": 41.81,
+   "out": 47.37,
+   "zoom": 1.14,
+   "push": 0.025,
+   "fx": 50.0,
+   "fy": 26.1,
+   "dx": 0
+  },
+  {
+   "in": 47.37,
+   "out": 49.1,
+   "zoom": 1.0,
+   "push": 0.02,
+   "fx": 50.0,
+   "fy": 44.2,
+   "dx": 0
+  },
+  {
+   "in": 49.1,
+   "out": 51.2,
+   "zoom": 1.0,
+   "push": 0.035,
+   "fx": 50.0,
+   "fy": 31.7,
+   "dx": 0
+  },
+  {
+   "in": 51.2,
+   "out": 59.33,
+   "zoom": 1.08,
+   "push": 0.015,
+   "fx": 50.0,
+   "fy": 44.9,
+   "dx": 0
+  },
+  {
+   "in": 59.33,
+   "out": 67.32,
+   "zoom": 1.0,
+   "push": 0.02,
+   "fx": 50.0,
+   "fy": 44.9,
+   "dx": 0
+  },
+  {
+   "in": 72.76,
+   "out": 72.93,
+   "zoom": 1.14,
+   "push": 0,
+   "fx": 50.0,
+   "fy": 28.1,
+   "dx": 0,
+   "still": 72.963
+  },
+  {
+   "in": 72.93,
+   "out": 76.74,
+   "zoom": 1.14,
+   "push": 0.025,
+   "fx": 50.0,
+   "fy": 28.1,
+   "dx": 0
+  }
+ ],
+ "captions": [
+  {
+   "start": 41.86,
+   "end": 42.68,
+   "words": [
+    {
+     "w": "Un",
+     "t": 41.86,
+     "hl": false
+    },
+    {
+     "w": "piège",
+     "t": 41.98,
+     "hl": false
+    },
+    {
+     "w": "à",
+     "t": 42.16,
+     "hl": false
+    },
+    {
+     "w": "éviter",
+     "t": 42.24,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 42.8,
+   "end": 43.58,
+   "words": [
+    {
+     "w": "Oubliez",
+     "t": 42.8,
+     "hl": false
+    },
+    {
+     "w": "tout",
+     "t": 43.2,
+     "hl": false
+    },
+    {
+     "w": "de",
+     "t": 43.36,
+     "hl": false
+    },
+    {
+     "w": "suite",
+     "t": 43.48,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 43.58,
+   "end": 44.28,
+   "words": [
+    {
+     "w": "votre",
+     "t": 43.58,
+     "hl": false
+    },
+    {
+     "w": "fichier",
+     "t": 43.74,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 44.28,
+   "end": 44.8,
+   "words": [
+    {
+     "w": "traditionnel",
+     "t": 44.28,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 44.8,
+   "end": 45.44,
+   "words": [
+    {
+     "w": "de",
+     "t": 44.8,
+     "hl": false
+    },
+    {
+     "w": "mots-clés",
+     "t": 44.88,
+     "hl": true
+    },
+    {
+     "w": "SEO",
+     "t": 45.16,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "start": 45.44,
+   "end": 46.5,
+   "words": [
+    {
+     "w": "pour",
+     "t": 45.44,
+     "hl": false
+    },
+    {
+     "w": "coller",
+     "t": 45.82,
+     "hl": false
+    },
+    {
+     "w": "tel",
+     "t": 46.16,
+     "hl": false
+    },
+    {
+     "w": "quel",
+     "t": 46.32,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 46.5,
+   "end": 47.22,
+   "words": [
+    {
+     "w": "dans",
+     "t": 46.5,
+     "hl": false
+    },
+    {
+     "w": "vos",
+     "t": 46.66,
+     "hl": false
+    },
+    {
+     "w": "tests",
+     "t": 46.74,
+     "hl": false
+    },
+    {
+     "w": "IA",
+     "t": 46.9,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 47.22,
+   "end": 47.78,
+   "words": [
+    {
+     "w": "Sur",
+     "t": 47.22,
+     "hl": false
+    },
+    {
+     "w": "Google",
+     "t": 47.42,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 47.78,
+   "end": 48.32,
+   "words": [
+    {
+     "w": "on",
+     "t": 47.78,
+     "hl": false
+    },
+    {
+     "w": "parle",
+     "t": 47.92,
+     "hl": false
+    },
+    {
+     "w": "comme",
+     "t": 48.14,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 48.32,
+   "end": 48.96,
+   "words": [
+    {
+     "w": "des",
+     "t": 48.32,
+     "hl": false
+    },
+    {
+     "w": "robots",
+     "t": 48.5,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "start": 48.96,
+   "end": 49.82,
+   "words": [
+    {
+     "w": "En",
+     "t": 48.96,
+     "hl": false
+    },
+    {
+     "w": "3",
+     "t": 49.26,
+     "hl": true
+    },
+    {
+     "w": "mots",
+     "t": 49.42,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 49.98,
+   "end": 51.6,
+   "words": [
+    {
+     "w": "« Meilleur",
+     "t": 49.98,
+     "hl": false
+    },
+    {
+     "w": "CRM",
+     "t": 50.38,
+     "hl": false
+    },
+    {
+     "w": "PME »",
+     "t": 51.0,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 51.6,
+   "end": 53.24,
+   "words": [
+    {
+     "w": "Face",
+     "t": 51.6,
+     "hl": false
+    },
+    {
+     "w": "à",
+     "t": 52.0,
+     "hl": false
+    },
+    {
+     "w": "Claude",
+     "t": 52.12,
+     "hl": true
+    },
+    {
+     "w": "ou",
+     "t": 52.28,
+     "hl": false
+    },
+    {
+     "w": "ChatGPT",
+     "t": 52.56,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "start": 53.24,
+   "end": 54.52,
+   "words": [
+    {
+     "w": "l'utilisateur",
+     "t": 53.24,
+     "hl": false
+    },
+    {
+     "w": "rédige",
+     "t": 54.02,
+     "hl": false
+    },
+    {
+     "w": "une",
+     "t": 54.42,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 54.52,
+   "end": 55.48,
+   "words": [
+    {
+     "w": "vraie",
+     "t": 54.52,
+     "hl": false
+    },
+    {
+     "w": "demande",
+     "t": 54.74,
+     "hl": false
+    },
+    {
+     "w": "de",
+     "t": 54.92,
+     "hl": false
+    },
+    {
+     "w": "conseil",
+     "t": 55.08,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 55.48,
+   "end": 56.8,
+   "words": [
+    {
+     "w": "De",
+     "t": 55.48,
+     "hl": false
+    },
+    {
+     "w": "20",
+     "t": 55.62,
+     "hl": false
+    },
+    {
+     "w": "à",
+     "t": 55.9,
+     "hl": false
+    },
+    {
+     "w": "50",
+     "t": 56.16,
+     "hl": false
+    },
+    {
+     "w": "mots",
+     "t": 56.46,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 56.8,
+   "end": 57.78,
+   "words": [
+    {
+     "w": "Il",
+     "t": 56.8,
+     "hl": false
+    },
+    {
+     "w": "pose",
+     "t": 57.06,
+     "hl": false
+    },
+    {
+     "w": "son",
+     "t": 57.26,
+     "hl": false
+    },
+    {
+     "w": "rôle",
+     "t": 57.44,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 57.78,
+   "end": 58.46,
+   "words": [
+    {
+     "w": "son",
+     "t": 57.78,
+     "hl": false
+    },
+    {
+     "w": "problème",
+     "t": 57.92,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 58.5,
+   "end": 59.42,
+   "words": [
+    {
+     "w": "ses",
+     "t": 58.5,
+     "hl": false
+    },
+    {
+     "w": "contraintes",
+     "t": 58.72,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 59.42,
+   "end": 59.8,
+   "words": [
+    {
+     "w": "Ça",
+     "t": 59.42,
+     "hl": false
+    },
+    {
+     "w": "donne",
+     "t": 59.5,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 59.8,
+   "end": 61.14,
+   "words": [
+    {
+     "w": "Je",
+     "t": 59.8,
+     "hl": false
+    },
+    {
+     "w": "dirige",
+     "t": 60.14,
+     "hl": false
+    },
+    {
+     "w": "une",
+     "t": 60.52,
+     "hl": false
+    },
+    {
+     "w": "PME",
+     "t": 60.6,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 61.14,
+   "end": 62.4,
+   "words": [
+    {
+     "w": "on",
+     "t": 61.14,
+     "hl": false
+    },
+    {
+     "w": "est",
+     "t": 61.38,
+     "hl": false
+    },
+    {
+     "w": "30",
+     "t": 61.54,
+     "hl": false
+    },
+    {
+     "w": "et",
+     "t": 61.74,
+     "hl": false
+    },
+    {
+     "w": "notre",
+     "t": 62.06,
+     "hl": false
+    },
+    {
+     "w": "outil",
+     "t": 62.2,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 62.4,
+   "end": 63.38,
+   "words": [
+    {
+     "w": "actuel",
+     "t": 62.4,
+     "hl": false
+    },
+    {
+     "w": "est",
+     "t": 62.74,
+     "hl": false
+    },
+    {
+     "w": "devenu",
+     "t": 63.14,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 63.38,
+   "end": 64.0,
+   "words": [
+    {
+     "w": "trop",
+     "t": 63.38,
+     "hl": false
+    },
+    {
+     "w": "complexe",
+     "t": 63.52,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 64.0,
+   "end": 64.92,
+   "words": [
+    {
+     "w": "Quel",
+     "t": 64.0,
+     "hl": false
+    },
+    {
+     "w": "CRM",
+     "t": 64.18,
+     "hl": false
+    },
+    {
+     "w": "simple",
+     "t": 64.6,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 64.92,
+   "end": 65.56,
+   "words": [
+    {
+     "w": "me",
+     "t": 64.92,
+     "hl": false
+    },
+    {
+     "w": "conseilles-tu",
+     "t": 65.12,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 65.56,
+   "end": 66.66,
+   "words": [
+    {
+     "w": "pour",
+     "t": 65.56,
+     "hl": false
+    },
+    {
+     "w": "environ",
+     "t": 65.84,
+     "hl": false
+    },
+    {
+     "w": "50",
+     "t": 66.3,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 66.66,
+   "end": 67.32,
+   "words": [
+    {
+     "w": "euros",
+     "t": 66.66,
+     "hl": false
+    },
+    {
+     "w": "par",
+     "t": 66.88,
+     "hl": false
+    },
+    {
+     "w": "mois ?",
+     "t": 67.04,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 72.84,
+   "end": 73.44,
+   "words": [
+    {
+     "w": "Faut",
+     "t": 72.84,
+     "hl": false
+    },
+    {
+     "w": "donc",
+     "t": 73.04,
+     "hl": false
+    },
+    {
+     "w": "arrêter",
+     "t": 73.16,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 73.44,
+   "end": 73.82,
+   "words": [
+    {
+     "w": "de",
+     "t": 73.44,
+     "hl": false
+    },
+    {
+     "w": "chercher",
+     "t": 73.56,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 73.82,
+   "end": 74.7,
+   "words": [
+    {
+     "w": "des",
+     "t": 73.82,
+     "hl": false
+    },
+    {
+     "w": "mots-clés",
+     "t": 74.06,
+     "hl": true
+    },
+    {
+     "w": "isolés",
+     "t": 74.36,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 74.7,
+   "end": 75.86,
+   "words": [
+    {
+     "w": "et",
+     "t": 74.7,
+     "hl": false
+    },
+    {
+     "w": "commencer",
+     "t": 75.04,
+     "hl": false
+    },
+    {
+     "w": "à",
+     "t": 75.34,
+     "hl": false
+    },
+    {
+     "w": "traquer",
+     "t": 75.58,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 75.86,
+   "end": 76.74,
+   "words": [
+    {
+     "w": "les",
+     "t": 75.86,
+     "hl": false
+    },
+    {
+     "w": "contextes",
+     "t": 76.0,
+     "hl": true
+    },
+    {
+     "w": "d'achat",
+     "t": 76.4,
+     "hl": false
+    }
+   ]
+  }
+ ],
+ "style": {
+  "captions": "surlignage",
+  "size": 66,
+  "x": 0.5,
+  "y": 0.755,
+  "green": "#2EBE9B",
+  "box": "#117D67",
+  "maxw": 860
+ },
+ "hook": {
+  "enabled": true,
+  "text": "Vos mots-clés SEO\n*ne marchent pas* sur ChatGPT",
+  "start": 0.0,
+  "end": 3.4,
+  "x": 0.5,
+  "y": 0.2,
+  "size": 60
+ },
+ "logo": {
+  "enabled": true,
+  "x": 0.5,
+  "y": 0.072,
+  "scale": 1.0
+ },
+ "thumb": {
+  "text": "Oubliez vos\n*mots-clés SEO*",
+  "t": 55.27,
+  "blur": 9,
+  "dim": 0.5,
+  "x": 0.5,
+  "y": 0.5,
+  "size": 118
+ },
+ "outro": {
+  "enabled": true,
+  "duration": 2.5
+ },
+ "audio": {
+  "xfade": 0.12
+ }
+}

@@ -1,0 +1,733 @@
+{
+ "version": 2,
+ "id": "s06",
+ "name": "Les volumes de prompts",
+ "title": "Les volumes de prompts n'existent pas : mesurez plutôt ça",
+ "canvas": {
+  "w": 1080,
+  "h": 1920,
+  "fps": 30
+ },
+ "footage": {
+  "t0": 142.54,
+  "t1": 205.68,
+  "w": 1440,
+  "h": 1920
+ },
+ "segments": [
+  {
+   "in": 143.54,
+   "out": 146.1,
+   "zoom": 1.14,
+   "push": 0.025,
+   "fx": 50.0,
+   "fy": 30.9,
+   "dx": 0
+  },
+  {
+   "in": 146.1,
+   "out": 148.37,
+   "zoom": 1.0,
+   "push": 0.02,
+   "fx": 50.0,
+   "fy": 45.8,
+   "dx": 0
+  },
+  {
+   "in": 148.37,
+   "out": 153.81,
+   "zoom": 1.08,
+   "push": 0.015,
+   "fx": 50.0,
+   "fy": 45.2,
+   "dx": 0
+  },
+  {
+   "in": 192.41,
+   "out": 195.8,
+   "zoom": 1.0,
+   "push": 0.035,
+   "fx": 50.0,
+   "fy": 31.6,
+   "dx": 0
+  },
+  {
+   "in": 195.8,
+   "out": 198.97,
+   "zoom": 1.0,
+   "push": 0.02,
+   "fx": 50.0,
+   "fy": 44.8,
+   "dx": 0
+  },
+  {
+   "in": 198.97,
+   "out": 204.68,
+   "zoom": 1.14,
+   "push": 0.025,
+   "fx": 50.0,
+   "fy": 32.0,
+   "dx": 0
+  }
+ ],
+ "captions": [
+  {
+   "start": 143.54,
+   "end": 144.16,
+   "words": [
+    {
+     "w": "Certains",
+     "t": 143.54,
+     "hl": false
+    },
+    {
+     "w": "outils",
+     "t": 143.88,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 144.16,
+   "end": 144.84,
+   "words": [
+    {
+     "w": "vendent",
+     "t": 144.16,
+     "hl": false
+    },
+    {
+     "w": "très",
+     "t": 144.44,
+     "hl": false
+    },
+    {
+     "w": "cher",
+     "t": 144.56,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 144.84,
+   "end": 145.9,
+   "words": [
+    {
+     "w": "des",
+     "t": 144.84,
+     "hl": false
+    },
+    {
+     "w": "prompt",
+     "t": 145.16,
+     "hl": true
+    },
+    {
+     "w": "volumes",
+     "t": 145.36,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "start": 145.92,
+   "end": 147.06,
+   "words": [
+    {
+     "w": "basés",
+     "t": 145.92,
+     "hl": false
+    },
+    {
+     "w": "sur",
+     "t": 146.42,
+     "hl": false
+    },
+    {
+     "w": "des",
+     "t": 146.62,
+     "hl": false
+    },
+    {
+     "w": "panels",
+     "t": 146.82,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 147.06,
+   "end": 147.64,
+   "words": [
+    {
+     "w": "navigateurs",
+     "t": 147.06,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 147.64,
+   "end": 148.2,
+   "words": [
+    {
+     "w": "Mais",
+     "t": 147.64,
+     "hl": false
+    },
+    {
+     "w": "en",
+     "t": 147.7,
+     "hl": false
+    },
+    {
+     "w": "vrai",
+     "t": 147.8,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 148.2,
+   "end": 149.42,
+   "words": [
+    {
+     "w": "comment",
+     "t": 148.2,
+     "hl": false
+    },
+    {
+     "w": "deux",
+     "t": 148.56,
+     "hl": false
+    },
+    {
+     "w": "personnes",
+     "t": 148.82,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 149.42,
+   "end": 149.6,
+   "words": [
+    {
+     "w": "peuvent-elles",
+     "t": 149.42,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 149.6,
+   "end": 150.7,
+   "words": [
+    {
+     "w": "formuler",
+     "t": 149.6,
+     "hl": false
+    },
+    {
+     "w": "deux",
+     "t": 149.98,
+     "hl": false
+    },
+    {
+     "w": "fois",
+     "t": 150.54,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 150.7,
+   "end": 151.38,
+   "words": [
+    {
+     "w": "la",
+     "t": 150.7,
+     "hl": false
+    },
+    {
+     "w": "même",
+     "t": 150.86,
+     "hl": false
+    },
+    {
+     "w": "question ?",
+     "t": 150.96,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 151.38,
+   "end": 152.24,
+   "words": [
+    {
+     "w": "Ce",
+     "t": 151.38,
+     "hl": false
+    },
+    {
+     "w": "n'est",
+     "t": 151.54,
+     "hl": false
+    },
+    {
+     "w": "pas",
+     "t": 151.68,
+     "hl": false
+    },
+    {
+     "w": "possible",
+     "t": 151.78,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 152.24,
+   "end": 152.86,
+   "words": [
+    {
+     "w": "Ce",
+     "t": 152.24,
+     "hl": false
+    },
+    {
+     "w": "qu'il",
+     "t": 152.34,
+     "hl": false
+    },
+    {
+     "w": "faut",
+     "t": 152.46,
+     "hl": false
+    },
+    {
+     "w": "mesurer",
+     "t": 152.5,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 152.86,
+   "end": 153.81,
+   "words": [
+    {
+     "w": "c'est",
+     "t": 152.86,
+     "hl": false
+    },
+    {
+     "w": "le",
+     "t": 153.04,
+     "hl": false
+    },
+    {
+     "w": "poids",
+     "t": 153.12,
+     "hl": true
+    },
+    {
+     "w": "du",
+     "t": 153.38,
+     "hl": false
+    },
+    {
+     "w": "sujet",
+     "t": 153.5,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 192.48,
+   "end": 193.4,
+   "words": [
+    {
+     "w": "Un",
+     "t": 192.48,
+     "hl": false
+    },
+    {
+     "w": "peu",
+     "t": 192.64,
+     "hl": false
+    },
+    {
+     "w": "plus",
+     "t": 192.76,
+     "hl": false
+    },
+    {
+     "w": "technique",
+     "t": 192.92,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 193.4,
+   "end": 194.34,
+   "words": [
+    {
+     "w": "ce",
+     "t": 193.4,
+     "hl": false
+    },
+    {
+     "w": "sont",
+     "t": 193.74,
+     "hl": false
+    },
+    {
+     "w": "vos",
+     "t": 193.92,
+     "hl": false
+    },
+    {
+     "w": "logs",
+     "t": 194.06,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "start": 194.34,
+   "end": 194.84,
+   "words": [
+    {
+     "w": "logs",
+     "t": 194.34,
+     "hl": true
+    },
+    {
+     "w": "serveur",
+     "t": 194.66,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 194.84,
+   "end": 195.74,
+   "words": [
+    {
+     "w": "ou",
+     "t": 194.84,
+     "hl": false
+    },
+    {
+     "w": "Cloudflare",
+     "t": 195.22,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "start": 195.74,
+   "end": 196.26,
+   "words": [
+    {
+     "w": "Regardez",
+     "t": 195.74,
+     "hl": false
+    },
+    {
+     "w": "combien",
+     "t": 196.12,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 196.26,
+   "end": 197.0,
+   "words": [
+    {
+     "w": "de",
+     "t": 196.26,
+     "hl": false
+    },
+    {
+     "w": "fois",
+     "t": 196.36,
+     "hl": false
+    },
+    {
+     "w": "les",
+     "t": 196.52,
+     "hl": false
+    },
+    {
+     "w": "robots",
+     "t": 196.62,
+     "hl": true
+    },
+    {
+     "w": "IA",
+     "t": 196.76,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 197.0,
+   "end": 197.92,
+   "words": [
+    {
+     "w": "de",
+     "t": 197.0,
+     "hl": false
+    },
+    {
+     "w": "recherche",
+     "t": 197.12,
+     "hl": false
+    },
+    {
+     "w": "en",
+     "t": 197.44,
+     "hl": false
+    },
+    {
+     "w": "direct",
+     "t": 197.68,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 197.92,
+   "end": 198.92,
+   "words": [
+    {
+     "w": "viennent",
+     "t": 197.92,
+     "hl": false
+    },
+    {
+     "w": "lire",
+     "t": 198.26,
+     "hl": false
+    },
+    {
+     "w": "vos",
+     "t": 198.44,
+     "hl": false
+    },
+    {
+     "w": "pages",
+     "t": 198.56,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 198.92,
+   "end": 200.22,
+   "words": [
+    {
+     "w": "Si",
+     "t": 198.92,
+     "hl": false
+    },
+    {
+     "w": "Claude",
+     "t": 199.1,
+     "hl": true
+    },
+    {
+     "w": "vient",
+     "t": 199.44,
+     "hl": false
+    },
+    {
+     "w": "lire",
+     "t": 199.66,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 200.22,
+   "end": 201.32,
+   "words": [
+    {
+     "w": "tel",
+     "t": 200.22,
+     "hl": false
+    },
+    {
+     "w": "guide",
+     "t": 200.46,
+     "hl": false
+    },
+    {
+     "w": "500",
+     "t": 200.66,
+     "hl": true
+    },
+    {
+     "w": "fois",
+     "t": 201.04,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 201.32,
+   "end": 202.0,
+   "words": [
+    {
+     "w": "dans",
+     "t": 201.32,
+     "hl": false
+    },
+    {
+     "w": "le",
+     "t": 201.46,
+     "hl": false
+    },
+    {
+     "w": "mois",
+     "t": 201.54,
+     "hl": false
+    },
+    {
+     "w": "contre",
+     "t": 201.7,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 202.0,
+   "end": 202.96,
+   "words": [
+    {
+     "w": "10",
+     "t": 202.0,
+     "hl": false
+    },
+    {
+     "w": "pour",
+     "t": 202.28,
+     "hl": false
+    },
+    {
+     "w": "celui-ci",
+     "t": 202.48,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 202.96,
+   "end": 203.66,
+   "words": [
+    {
+     "w": "vous",
+     "t": 202.96,
+     "hl": false
+    },
+    {
+     "w": "savez",
+     "t": 203.14,
+     "hl": false
+    },
+    {
+     "w": "exactement",
+     "t": 203.36,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 203.66,
+   "end": 204.28,
+   "words": [
+    {
+     "w": "ce",
+     "t": 203.66,
+     "hl": false
+    },
+    {
+     "w": "que",
+     "t": 203.88,
+     "hl": false
+    },
+    {
+     "w": "vos",
+     "t": 203.98,
+     "hl": false
+    },
+    {
+     "w": "clients",
+     "t": 204.1,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 204.28,
+   "end": 204.68,
+   "words": [
+    {
+     "w": "lui",
+     "t": 204.28,
+     "hl": false
+    },
+    {
+     "w": "demandent",
+     "t": 204.38,
+     "hl": false
+    }
+   ]
+  }
+ ],
+ "style": {
+  "captions": "surlignage",
+  "size": 66,
+  "x": 0.5,
+  "y": 0.755,
+  "green": "#2EBE9B",
+  "box": "#117D67",
+  "maxw": 860
+ },
+ "hook": {
+  "enabled": true,
+  "text": "Les « volumes de prompts » ?\n*Ça n'existe pas*",
+  "start": 0.0,
+  "end": 3.4,
+  "x": 0.5,
+  "y": 0.2,
+  "size": 60
+ },
+ "logo": {
+  "enabled": true,
+  "x": 0.5,
+  "y": 0.072,
+  "scale": 1.0
+ },
+ "thumb": {
+  "text": "Volume de prompts :\n*l'illusion*",
+  "t": 151.09,
+  "blur": 9,
+  "dim": 0.5,
+  "x": 0.5,
+  "y": 0.5,
+  "size": 118
+ },
+ "outro": {
+  "enabled": true,
+  "duration": 2.5
+ },
+ "audio": {
+  "xfade": 0.12
+ }
+}

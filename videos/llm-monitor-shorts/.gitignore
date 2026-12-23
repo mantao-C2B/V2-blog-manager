@@ -1,0 +1,16 @@
+# media and generated files (rebuilt by tools/shorts.py)
+assets/s??.mp4
+assets/stills/
+assets/*.wav
+tools/audio16k.wav
+tools/models/
+tools/__pycache__/
+index.html
+editor/index.html
+editor/edits.json
+editor/fonts/
+editor/media/
+renders/
+snapshots/
+.hyperframes/
+node_modules/

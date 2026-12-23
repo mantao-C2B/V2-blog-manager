@@ -1,0 +1,779 @@
+{
+ "version": 2,
+ "id": "s07",
+ "name": "Le nouvel outil de Bing",
+ "title": "Topic Portfolio : le nouvel outil de Bing pour l'IA",
+ "canvas": {
+  "w": 1080,
+  "h": 1920,
+  "fps": 30
+ },
+ "footage": {
+  "t0": 140.12,
+  "t1": 179.0,
+  "w": 1440,
+  "h": 1920
+ },
+ "segments": [
+  {
+   "in": 141.12,
+   "out": 143.54,
+   "zoom": 1.0,
+   "push": 0.02,
+   "fx": 50.0,
+   "fy": 47.1,
+   "dx": 0
+  },
+  {
+   "in": 156.55,
+   "out": 157.8,
+   "zoom": 1.0,
+   "push": 0.02,
+   "fx": 50.0,
+   "fy": 43.7,
+   "dx": 0
+  },
+  {
+   "in": 157.8,
+   "out": 161.27,
+   "zoom": 1.14,
+   "push": 0.025,
+   "fx": 50.0,
+   "fy": 34.2,
+   "dx": 0
+  },
+  {
+   "in": 161.27,
+   "out": 164.27,
+   "zoom": 1.0,
+   "push": 0.035,
+   "fx": 50.0,
+   "fy": 31.5,
+   "dx": 0
+  },
+  {
+   "in": 164.27,
+   "out": 166.5,
+   "zoom": 1.08,
+   "push": 0.015,
+   "fx": 50.0,
+   "fy": 46.8,
+   "dx": 0
+  },
+  {
+   "in": 166.5,
+   "out": 170.0,
+   "zoom": 1.14,
+   "push": 0.025,
+   "fx": 50.0,
+   "fy": 31.1,
+   "dx": 0
+  },
+  {
+   "in": 170.0,
+   "out": 178.0,
+   "zoom": 1.0,
+   "push": 0.035,
+   "fx": 50.0,
+   "fy": 31.1,
+   "dx": 0
+  }
+ ],
+ "captions": [
+  {
+   "start": 141.18,
+   "end": 142.0,
+   "words": [
+    {
+     "w": "Comment",
+     "t": 141.18,
+     "hl": false
+    },
+    {
+     "w": "savoir",
+     "t": 141.48,
+     "hl": false
+    },
+    {
+     "w": "quel",
+     "t": 141.7,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 142.0,
+   "end": 143.08,
+   "words": [
+    {
+     "w": "sujet",
+     "t": 142.0,
+     "hl": false
+    },
+    {
+     "w": "pèse",
+     "t": 142.24,
+     "hl": false
+    },
+    {
+     "w": "le",
+     "t": 142.64,
+     "hl": false
+    },
+    {
+     "w": "plus",
+     "t": 142.74,
+     "hl": false
+    },
+    {
+     "w": "lourd",
+     "t": 142.88,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 143.08,
+   "end": 143.54,
+   "words": [
+    {
+     "w": "en",
+     "t": 143.08,
+     "hl": false
+    },
+    {
+     "w": "volume ?",
+     "t": 143.16,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 156.62,
+   "end": 157.7,
+   "words": [
+    {
+     "w": "Bing",
+     "t": 156.62,
+     "hl": false
+    },
+    {
+     "w": "Webmaster",
+     "t": 156.8,
+     "hl": false
+    },
+    {
+     "w": "Tools",
+     "t": 157.2,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 157.7,
+   "end": 158.58,
+   "words": [
+    {
+     "w": "Vous",
+     "t": 157.7,
+     "hl": false
+    },
+    {
+     "w": "avez",
+     "t": 157.86,
+     "hl": false
+    },
+    {
+     "w": "dorénavant",
+     "t": 158.1,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 158.58,
+   "end": 158.9,
+   "words": [
+    {
+     "w": "à",
+     "t": 158.58,
+     "hl": false
+    },
+    {
+     "w": "disposition",
+     "t": 158.66,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 158.9,
+   "end": 159.92,
+   "words": [
+    {
+     "w": "un",
+     "t": 158.9,
+     "hl": false
+    },
+    {
+     "w": "outil",
+     "t": 159.36,
+     "hl": false
+    },
+    {
+     "w": "en",
+     "t": 159.58,
+     "hl": false
+    },
+    {
+     "w": "bêta",
+     "t": 159.68,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "start": 159.92,
+   "end": 161.24,
+   "words": [
+    {
+     "w": "nommé",
+     "t": 159.92,
+     "hl": false
+    },
+    {
+     "w": "Topic",
+     "t": 160.28,
+     "hl": true
+    },
+    {
+     "w": "Portfolio",
+     "t": 160.7,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "start": 161.24,
+   "end": 161.56,
+   "words": [
+    {
+     "w": "Il",
+     "t": 161.24,
+     "hl": false
+    },
+    {
+     "w": "n'est",
+     "t": 161.32,
+     "hl": false
+    },
+    {
+     "w": "pas",
+     "t": 161.4,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 161.56,
+   "end": 162.04,
+   "words": [
+    {
+     "w": "encore",
+     "t": 161.56,
+     "hl": false
+    },
+    {
+     "w": "accessible",
+     "t": 161.7,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 162.04,
+   "end": 162.66,
+   "words": [
+    {
+     "w": "à",
+     "t": 162.04,
+     "hl": false
+    },
+    {
+     "w": "tout",
+     "t": 162.24,
+     "hl": false
+    },
+    {
+     "w": "le",
+     "t": 162.32,
+     "hl": false
+    },
+    {
+     "w": "monde",
+     "t": 162.4,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 162.66,
+   "end": 163.36,
+   "words": [
+    {
+     "w": "mais",
+     "t": 162.66,
+     "hl": false
+    },
+    {
+     "w": "devrait",
+     "t": 162.92,
+     "hl": false
+    },
+    {
+     "w": "l'être",
+     "t": 163.16,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 163.36,
+   "end": 164.14,
+   "words": [
+    {
+     "w": "très",
+     "t": 163.36,
+     "hl": false
+    },
+    {
+     "w": "prochainement",
+     "t": 163.6,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 164.14,
+   "end": 165.12,
+   "words": [
+    {
+     "w": "On",
+     "t": 164.14,
+     "hl": false
+    },
+    {
+     "w": "a",
+     "t": 164.36,
+     "hl": false
+    },
+    {
+     "w": "pu",
+     "t": 164.4,
+     "hl": false
+    },
+    {
+     "w": "y",
+     "t": 164.62,
+     "hl": false
+    },
+    {
+     "w": "accéder",
+     "t": 164.74,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 165.12,
+   "end": 165.74,
+   "words": [
+    {
+     "w": "et",
+     "t": 165.12,
+     "hl": false
+    },
+    {
+     "w": "c'est",
+     "t": 165.36,
+     "hl": false
+    },
+    {
+     "w": "vraiment",
+     "t": 165.62,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 165.74,
+   "end": 166.38,
+   "words": [
+    {
+     "w": "une",
+     "t": 165.74,
+     "hl": false
+    },
+    {
+     "w": "pépite",
+     "t": 165.9,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "start": 166.38,
+   "end": 167.26,
+   "words": [
+    {
+     "w": "Il",
+     "t": 166.38,
+     "hl": false
+    },
+    {
+     "w": "vous",
+     "t": 166.66,
+     "hl": false
+    },
+    {
+     "w": "permet",
+     "t": 166.8,
+     "hl": false
+    },
+    {
+     "w": "de",
+     "t": 167.02,
+     "hl": false
+    },
+    {
+     "w": "voir",
+     "t": 167.1,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 167.26,
+   "end": 168.0,
+   "words": [
+    {
+     "w": "les",
+     "t": 167.26,
+     "hl": false
+    },
+    {
+     "w": "volumes",
+     "t": 167.4,
+     "hl": false
+    },
+    {
+     "w": "de",
+     "t": 167.58,
+     "hl": false
+    },
+    {
+     "w": "recherche",
+     "t": 167.74,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 168.0,
+   "end": 169.06,
+   "words": [
+    {
+     "w": "liés",
+     "t": 168.0,
+     "hl": false
+    },
+    {
+     "w": "à",
+     "t": 168.48,
+     "hl": false
+    },
+    {
+     "w": "vos",
+     "t": 168.6,
+     "hl": false
+    },
+    {
+     "w": "thèmes",
+     "t": 168.76,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 169.06,
+   "end": 169.84,
+   "words": [
+    {
+     "w": "de",
+     "t": 169.06,
+     "hl": false
+    },
+    {
+     "w": "prédilection",
+     "t": 169.2,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 169.84,
+   "end": 170.82,
+   "words": [
+    {
+     "w": "votre",
+     "t": 169.84,
+     "hl": false
+    },
+    {
+     "w": "part",
+     "t": 170.12,
+     "hl": false
+    },
+    {
+     "w": "de",
+     "t": 170.48,
+     "hl": false
+    },
+    {
+     "w": "citation",
+     "t": 170.58,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 170.82,
+   "end": 171.6,
+   "words": [
+    {
+     "w": "sur",
+     "t": 170.82,
+     "hl": false
+    },
+    {
+     "w": "ces",
+     "t": 171.12,
+     "hl": false
+    },
+    {
+     "w": "thèmes",
+     "t": 171.26,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 171.6,
+   "end": 172.0,
+   "words": [
+    {
+     "w": "mais",
+     "t": 171.6,
+     "hl": false
+    },
+    {
+     "w": "également",
+     "t": 171.76,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 172.0,
+   "end": 172.98,
+   "words": [
+    {
+     "w": "et",
+     "t": 172.0,
+     "hl": false
+    },
+    {
+     "w": "surtout",
+     "t": 172.34,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 172.98,
+   "end": 173.7,
+   "words": [
+    {
+     "w": "vous",
+     "t": 172.98,
+     "hl": false
+    },
+    {
+     "w": "propose",
+     "t": 173.38,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 173.7,
+   "end": 174.92,
+   "words": [
+    {
+     "w": "des",
+     "t": 173.7,
+     "hl": false
+    },
+    {
+     "w": "prompts",
+     "t": 173.92,
+     "hl": true
+    },
+    {
+     "w": "associés",
+     "t": 174.08,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 174.92,
+   "end": 175.96,
+   "words": [
+    {
+     "w": "à",
+     "t": 174.92,
+     "hl": false
+    },
+    {
+     "w": "vos",
+     "t": 174.94,
+     "hl": false
+    },
+    {
+     "w": "thèmes",
+     "t": 175.04,
+     "hl": false
+    },
+    {
+     "w": "que",
+     "t": 175.32,
+     "hl": false
+    },
+    {
+     "w": "vous",
+     "t": 175.72,
+     "hl": false
+    },
+    {
+     "w": "ne",
+     "t": 175.84,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 175.96,
+   "end": 176.66,
+   "words": [
+    {
+     "w": "ciblez",
+     "t": 175.96,
+     "hl": false
+    },
+    {
+     "w": "pas",
+     "t": 176.16,
+     "hl": false
+    },
+    {
+     "w": "encore",
+     "t": 176.24,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 176.66,
+   "end": 177.48,
+   "words": [
+    {
+     "w": "ainsi",
+     "t": 176.66,
+     "hl": false
+    },
+    {
+     "w": "que",
+     "t": 177.0,
+     "hl": false
+    },
+    {
+     "w": "leur",
+     "t": 177.16,
+     "hl": false
+    },
+    {
+     "w": "volume",
+     "t": 177.26,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 177.48,
+   "end": 178.0,
+   "words": [
+    {
+     "w": "de",
+     "t": 177.48,
+     "hl": false
+    },
+    {
+     "w": "recherche",
+     "t": 177.6,
+     "hl": false
+    }
+   ]
+  }
+ ],
+ "style": {
+  "captions": "surlignage",
+  "size": 66,
+  "x": 0.5,
+  "y": 0.755,
+  "green": "#2EBE9B",
+  "box": "#117D67",
+  "maxw": 860
+ },
+ "hook": {
+  "enabled": true,
+  "text": "Le nouvel outil de Bing\nencore en *bêta*",
+  "start": 0.0,
+  "end": 2.32,
+  "x": 0.5,
+  "y": 0.2,
+  "size": 60
+ },
+ "logo": {
+  "enabled": true,
+  "x": 0.5,
+  "y": 0.072,
+  "scale": 1.0
+ },
+ "thumb": {
+  "text": "Le nouvel outil\n*bêta* de Bing",
+  "t": 142.33,
+  "blur": 9,
+  "dim": 0.5,
+  "x": 0.5,
+  "y": 0.5,
+  "size": 118
+ },
+ "outro": {
+  "enabled": true,
+  "duration": 2.5
+ },
+ "audio": {
+  "xfade": 0.12
+ }
+}

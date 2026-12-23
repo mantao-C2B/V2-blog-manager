@@ -1,0 +1,761 @@
+{
+ "version": 2,
+ "id": "s09",
+ "name": "Même question, autres marques",
+ "title": "ChatGPT ne recommande pas la même marque à tout le monde",
+ "canvas": {
+  "w": 1080,
+  "h": 1920,
+  "fps": 30
+ },
+ "footage": {
+  "t0": 232.63,
+  "t1": 291.13,
+  "w": 1440,
+  "h": 1920
+ },
+ "segments": [
+  {
+   "in": 243.21,
+   "out": 243.27,
+   "zoom": 1.0,
+   "push": 0,
+   "fx": 50.0,
+   "fy": 45.1,
+   "dx": 0,
+   "still": 243.303
+  },
+  {
+   "in": 243.27,
+   "out": 246.1,
+   "zoom": 1.0,
+   "push": 0.02,
+   "fx": 50.0,
+   "fy": 45.1,
+   "dx": 0
+  },
+  {
+   "in": 246.1,
+   "out": 248.7,
+   "zoom": 1.14,
+   "push": 0.025,
+   "fx": 50.0,
+   "fy": 32.0,
+   "dx": 0
+  },
+  {
+   "in": 248.7,
+   "out": 250.12,
+   "zoom": 1.0,
+   "push": 0.035,
+   "fx": 50.0,
+   "fy": 31.9,
+   "dx": 0
+  },
+  {
+   "in": 233.63,
+   "out": 238.9,
+   "zoom": 1.14,
+   "push": 0.025,
+   "fx": 50.0,
+   "fy": 30.9,
+   "dx": 0
+  },
+  {
+   "in": 238.9,
+   "out": 242.03,
+   "zoom": 1.0,
+   "push": 0.035,
+   "fx": 50.0,
+   "fy": 30.9,
+   "dx": 0
+  },
+  {
+   "in": 242.03,
+   "out": 243.21,
+   "zoom": 1.14,
+   "push": 0.025,
+   "fx": 50.0,
+   "fy": 30.7,
+   "dx": 0
+  },
+  {
+   "in": 282.34,
+   "out": 282.4,
+   "zoom": 1.0,
+   "push": 0,
+   "fx": 50.0,
+   "fy": 45.0,
+   "dx": 0,
+   "still": 282.433
+  },
+  {
+   "in": 282.4,
+   "out": 285.43,
+   "zoom": 1.0,
+   "push": 0.02,
+   "fx": 50.0,
+   "fy": 45.0,
+   "dx": 0
+  },
+  {
+   "in": 285.43,
+   "out": 290.13,
+   "zoom": 1.0,
+   "push": 0.035,
+   "fx": 50.0,
+   "fy": 30.9,
+   "dx": 0
+  }
+ ],
+ "captions": [
+  {
+   "start": 243.24,
+   "end": 243.6,
+   "words": [
+    {
+     "w": "Si",
+     "t": 243.24,
+     "hl": false
+    },
+    {
+     "w": "un",
+     "t": 243.38,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 243.6,
+   "end": 244.46,
+   "words": [
+    {
+     "w": "directeur",
+     "t": 243.6,
+     "hl": true
+    },
+    {
+     "w": "financier",
+     "t": 244.02,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "start": 244.46,
+   "end": 244.78,
+   "words": [
+    {
+     "w": "et",
+     "t": 244.46,
+     "hl": false
+    },
+    {
+     "w": "un",
+     "t": 244.66,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 244.78,
+   "end": 245.66,
+   "words": [
+    {
+     "w": "responsable",
+     "t": 244.78,
+     "hl": true
+    },
+    {
+     "w": "opérationnel",
+     "t": 245.22,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "start": 245.66,
+   "end": 246.62,
+   "words": [
+    {
+     "w": "posent",
+     "t": 245.66,
+     "hl": false
+    },
+    {
+     "w": "une",
+     "t": 245.96,
+     "hl": false
+    },
+    {
+     "w": "question",
+     "t": 246.14,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 246.62,
+   "end": 247.7,
+   "words": [
+    {
+     "w": "à",
+     "t": 246.62,
+     "hl": false
+    },
+    {
+     "w": "ChatGPT",
+     "t": 246.96,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "start": 247.7,
+   "end": 248.62,
+   "words": [
+    {
+     "w": "la",
+     "t": 247.7,
+     "hl": false
+    },
+    {
+     "w": "même",
+     "t": 247.86,
+     "hl": false
+    },
+    {
+     "w": "question",
+     "t": 248.08,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 248.62,
+   "end": 249.58,
+   "words": [
+    {
+     "w": "les",
+     "t": 248.62,
+     "hl": false
+    },
+    {
+     "w": "recommandations",
+     "t": 248.94,
+     "hl": false
+    },
+    {
+     "w": "ne",
+     "t": 249.48,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 249.58,
+   "end": 250.12,
+   "words": [
+    {
+     "w": "seront",
+     "t": 249.58,
+     "hl": false
+    },
+    {
+     "w": "pas",
+     "t": 249.68,
+     "hl": false
+    },
+    {
+     "w": "les",
+     "t": 249.82,
+     "hl": false
+    },
+    {
+     "w": "mêmes",
+     "t": 249.9,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 233.66,
+   "end": 234.72,
+   "words": [
+    {
+     "w": "Inutile",
+     "t": 233.66,
+     "hl": false
+    },
+    {
+     "w": "d'aller",
+     "t": 234.12,
+     "hl": false
+    },
+    {
+     "w": "empiler",
+     "t": 234.34,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 234.72,
+   "end": 236.06,
+   "words": [
+    {
+     "w": "2000",
+     "t": 234.72,
+     "hl": false
+    },
+    {
+     "w": "questions",
+     "t": 235.1,
+     "hl": false
+    },
+    {
+     "w": "au",
+     "t": 235.54,
+     "hl": false
+    },
+    {
+     "w": "hasard",
+     "t": 235.7,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 236.06,
+   "end": 237.34,
+   "words": [
+    {
+     "w": "Visez",
+     "t": 236.06,
+     "hl": false
+    },
+    {
+     "w": "50",
+     "t": 236.4,
+     "hl": true
+    },
+    {
+     "w": "à",
+     "t": 236.76,
+     "hl": true
+    },
+    {
+     "w": "150",
+     "t": 237.08,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "start": 237.34,
+   "end": 238.72,
+   "words": [
+    {
+     "w": "prompts",
+     "t": 237.34,
+     "hl": true
+    },
+    {
+     "w": "stratégiques",
+     "t": 237.96,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 239.28,
+   "end": 239.82,
+   "words": [
+    {
+     "w": "Il",
+     "t": 239.28,
+     "hl": false
+    },
+    {
+     "w": "faut",
+     "t": 239.42,
+     "hl": false
+    },
+    {
+     "w": "savoir",
+     "t": 239.42,
+     "hl": false
+    },
+    {
+     "w": "qui",
+     "t": 239.42,
+     "hl": false
+    },
+    {
+     "w": "parle",
+     "t": 239.42,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 239.82,
+   "end": 240.52,
+   "words": [
+    {
+     "w": "le",
+     "t": 239.82,
+     "hl": false
+    },
+    {
+     "w": "persona",
+     "t": 240.12,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "start": 240.52,
+   "end": 241.26,
+   "words": [
+    {
+     "w": "et",
+     "t": 240.52,
+     "hl": false
+    },
+    {
+     "w": "où",
+     "t": 240.72,
+     "hl": false
+    },
+    {
+     "w": "il",
+     "t": 240.96,
+     "hl": false
+    },
+    {
+     "w": "en",
+     "t": 241.1,
+     "hl": false
+    },
+    {
+     "w": "est",
+     "t": 241.22,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 241.26,
+   "end": 241.94,
+   "words": [
+    {
+     "w": "dans",
+     "t": 241.26,
+     "hl": false
+    },
+    {
+     "w": "sa",
+     "t": 241.36,
+     "hl": false
+    },
+    {
+     "w": "réflexion",
+     "t": 241.46,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 241.94,
+   "end": 242.64,
+   "words": [
+    {
+     "w": "Le",
+     "t": 241.94,
+     "hl": false
+    },
+    {
+     "w": "persona",
+     "t": 242.16,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "start": 242.64,
+   "end": 243.21,
+   "words": [
+    {
+     "w": "ça",
+     "t": 242.64,
+     "hl": false
+    },
+    {
+     "w": "change",
+     "t": 242.8,
+     "hl": false
+    },
+    {
+     "w": "tout",
+     "t": 243.02,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 282.38,
+   "end": 283.1,
+   "words": [
+    {
+     "w": "Si",
+     "t": 282.38,
+     "hl": false
+    },
+    {
+     "w": "vous",
+     "t": 282.52,
+     "hl": false
+    },
+    {
+     "w": "voulez",
+     "t": 282.66,
+     "hl": false
+    },
+    {
+     "w": "voir",
+     "t": 282.86,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 283.1,
+   "end": 284.1,
+   "words": [
+    {
+     "w": "où",
+     "t": 283.1,
+     "hl": false
+    },
+    {
+     "w": "se",
+     "t": 283.32,
+     "hl": false
+    },
+    {
+     "w": "situe",
+     "t": 283.44,
+     "hl": false
+    },
+    {
+     "w": "votre",
+     "t": 283.72,
+     "hl": false
+    },
+    {
+     "w": "marque",
+     "t": 283.86,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 284.1,
+   "end": 284.86,
+   "words": [
+    {
+     "w": "aujourd'hui",
+     "t": 284.1,
+     "hl": false
+    },
+    {
+     "w": "face",
+     "t": 284.42,
+     "hl": false
+    },
+    {
+     "w": "à",
+     "t": 284.58,
+     "hl": false
+    },
+    {
+     "w": "vos",
+     "t": 284.76,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 284.86,
+   "end": 286.1,
+   "words": [
+    {
+     "w": "concurrents",
+     "t": 284.86,
+     "hl": true
+    },
+    {
+     "w": "sur",
+     "t": 285.34,
+     "hl": false
+    },
+    {
+     "w": "ChatGPT",
+     "t": 285.44,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "start": 286.1,
+   "end": 286.94,
+   "words": [
+    {
+     "w": "Gemini",
+     "t": 286.1,
+     "hl": true
+    },
+    {
+     "w": "ou",
+     "t": 286.48,
+     "hl": false
+    },
+    {
+     "w": "Claude",
+     "t": 286.64,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "start": 286.94,
+   "end": 287.88,
+   "words": [
+    {
+     "w": "je",
+     "t": 286.94,
+     "hl": false
+    },
+    {
+     "w": "vous",
+     "t": 287.38,
+     "hl": false
+    },
+    {
+     "w": "mets",
+     "t": 287.46,
+     "hl": false
+    },
+    {
+     "w": "le",
+     "t": 287.6,
+     "hl": false
+    },
+    {
+     "w": "lien",
+     "t": 287.68,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 287.88,
+   "end": 288.86,
+   "words": [
+    {
+     "w": "vers",
+     "t": 287.88,
+     "hl": false
+    },
+    {
+     "w": "LLM",
+     "t": 288.26,
+     "hl": true
+    },
+    {
+     "w": "Monitor",
+     "t": 288.66,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "start": 288.86,
+   "end": 289.56,
+   "words": [
+    {
+     "w": "juste",
+     "t": 288.86,
+     "hl": false
+    },
+    {
+     "w": "en",
+     "t": 289.18,
+     "hl": false
+    },
+    {
+     "w": "dessous",
+     "t": 289.34,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 289.56,
+   "end": 290.13,
+   "words": [
+    {
+     "w": "en",
+     "t": 289.56,
+     "hl": false
+    },
+    {
+     "w": "description",
+     "t": 289.72,
+     "hl": false
+    }
+   ]
+  }
+ ],
+ "style": {
+  "captions": "surlignage",
+  "size": 66,
+  "x": 0.5,
+  "y": 0.755,
+  "green": "#2EBE9B",
+  "box": "#117D67",
+  "maxw": 860
+ },
+ "hook": {
+  "enabled": true,
+  "text": "Même question,\n*pas les mêmes marques*",
+  "start": 0.0,
+  "end": 3.4,
+  "x": 0.5,
+  "y": 0.2,
+  "size": 60
+ },
+ "logo": {
+  "enabled": true,
+  "x": 0.5,
+  "y": 0.072,
+  "scale": 1.0
+ },
+ "thumb": {
+  "text": "Même question,\n*autres marques*",
+  "t": 283.91,
+  "blur": 9,
+  "dim": 0.5,
+  "x": 0.5,
+  "y": 0.5,
+  "size": 118
+ },
+ "outro": {
+  "enabled": true,
+  "duration": 2.5
+ },
+ "audio": {
+  "xfade": 0.12
+ }
+}

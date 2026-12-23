@@ -1,6 +1,6 @@
 ---
 name: montage-video-9x16
-description: Monter une vidéo verticale face caméra (LLM Monitor ou Click2Buy / Market Connect, LinkedIn) à partir d'un lien Drive ou d'un fichier — coupes et zooms légers, sous-titres une ligne aux couleurs de la marque (mots clés en vert LLM Monitor ou surlignés en orange Click2Buy), musique légère (LLM Monitor), outro logo 9:16 de la marque, rendus MP4 et une interface de montage publiée (artefact) que l'utilisateur modifie et exporte seul. À utiliser dès qu'on donne une nouvelle vidéo à monter « comme la vidéo AI Shelf » ou « comme la vidéo Tech4Retail », « avec l'interface de montage », ou une vidéo verticale de Guillaume, Maxence ou de l'équipe à sous-titrer et habiller.
+description: Monter une vidéo verticale face caméra (LLM Monitor ou Click2Buy / Market Connect, LinkedIn) à partir d'un lien Drive ou d'un fichier — coupes et zooms légers, sous-titres une ligne aux couleurs de la marque (mots clés en vert LLM Monitor ou surlignés en orange Click2Buy), musique légère (LLM Monitor), outro logo 9:16 de la marque, rendus MP4 et une interface de montage publiée (artefact) que l'utilisateur modifie et exporte seul. À utiliser dès qu'on donne une nouvelle vidéo à monter « comme la vidéo AI Shelf » ou « comme la vidéo Tech4Retail », « avec l'interface de montage », ou une vidéo verticale de Guillaume, Maxence ou de l'équipe à sous-titrer et habiller. Aussi pour découper une vidéo horizontale (16:9) en plusieurs shorts de 30 s (YouTube Shorts, LinkedIn, Google Ads) avec accroche, miniature et titre par short, « comme les shorts Les prompts de vos clients ».
 ---
 
 # Montage vidéo 9:16 avec interface d'édition
@@ -34,6 +34,24 @@ et `videos/click2buy-sequence03/` (Click2Buy, sans musique).
    `ArtifactData list` sur la collection `montage` (vide au départ : la page part du montage d'origine).
 8. **Livraison.** Les vidéos, le lien de l'interface, ce qu'on peut y modifier, les points à vérifier
    (noms propres, dates). Commit + push des fichiers du projet (pas les médias).
+
+## Plusieurs shorts depuis une vidéo horizontale
+
+Modèle : `videos/llm-monitor-shorts/` (lire son `README.md`, récapitulatif à valider dans `SHORTS.md`). Pipeline
+`tools/shorts.py` (`edits`, `footage`, `build`, `render`, `editor`) :
+
+- `tools/track.py` détecte les plans de caméra et le visage (YuNet), et le recadrage 9:16 suit le visage plan par plan.
+  L'utilisateur insiste pour que l'intervenant soit **bien centré** à chaque plan : vérifier une planche de tous les plans.
+- Choisir des passages autonomes de 20 à 30 s, avec la phrase la plus forte en tête (l'accroche peut venir d'un autre
+  moment de la vidéo). Pour chaque short : titre d'accroche à l'écran (3 s), miniature, titre de publication.
+  Tout faire valider à l'utilisateur.
+- Si la source a déjà une musique de fond, n'en ajouter aucune et ne pas resserrer les pauses. Croiser le son sur 0,12 s
+  entre passages non contigus.
+- Sous-titres à 0,755 de la hauteur : plus haut, ils cachent la bouche sur les plans serrés.
+- Outro court : `videos/_modele-montage-9x16/assets/outro-court.mp4` (2,5 s), venant de
+  `videos/llm-monitor-outro-court-9x16/`.
+- Interface multi-shorts : `editor/shorts.template.html`. Elle se publie avec `publish_files` en plusieurs appels
+  (64 Mo max par appel), puis `declare_capabilities`.
 
 ## Charte (guide logo LLM Monitor)
 

@@ -1,0 +1,663 @@
+{
+ "version": 2,
+ "id": "s04",
+ "name": "La pépite cachée de Bing",
+ "title": "La pépite cachée de Bing pour suivre l'IA",
+ "canvas": {
+  "w": 1080,
+  "h": 1920,
+  "fps": 30
+ },
+ "footage": {
+  "t0": 102.4,
+  "t1": 127.12,
+  "w": 1440,
+  "h": 1920
+ },
+ "segments": [
+  {
+   "in": 103.4,
+   "out": 103.6,
+   "zoom": 1.14,
+   "push": 0,
+   "fx": 50.0,
+   "fy": 29.8,
+   "dx": 0,
+   "still": 103.633
+  },
+  {
+   "in": 103.6,
+   "out": 111.07,
+   "zoom": 1.14,
+   "push": 0.025,
+   "fx": 50.0,
+   "fy": 29.8,
+   "dx": 0
+  },
+  {
+   "in": 111.07,
+   "out": 117.17,
+   "zoom": 1.0,
+   "push": 0.035,
+   "fx": 50.0,
+   "fy": 30.1,
+   "dx": 0
+  },
+  {
+   "in": 117.17,
+   "out": 120.3,
+   "zoom": 1.0,
+   "push": 0.02,
+   "fx": 50.0,
+   "fy": 42.8,
+   "dx": 0
+  },
+  {
+   "in": 120.3,
+   "out": 126.12,
+   "zoom": 1.08,
+   "push": 0.015,
+   "fx": 50.0,
+   "fy": 45.5,
+   "dx": 0
+  }
+ ],
+ "captions": [
+  {
+   "start": 103.5,
+   "end": 104.54,
+   "words": [
+    {
+     "w": "Bing",
+     "t": 103.5,
+     "hl": false
+    },
+    {
+     "w": "Webmaster",
+     "t": 103.68,
+     "hl": false
+    },
+    {
+     "w": "Tools",
+     "t": 104.12,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 104.54,
+   "end": 104.96,
+   "words": [
+    {
+     "w": "Alors",
+     "t": 104.54,
+     "hl": false
+    },
+    {
+     "w": "oui",
+     "t": 104.68,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 104.96,
+   "end": 106.44,
+   "words": [
+    {
+     "w": "Bing",
+     "t": 104.96,
+     "hl": false
+    },
+    {
+     "w": "5",
+     "t": 105.62,
+     "hl": false
+    },
+    {
+     "w": "%",
+     "t": 106.18,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 106.44,
+   "end": 107.04,
+   "words": [
+    {
+     "w": "de",
+     "t": 106.44,
+     "hl": false
+    },
+    {
+     "w": "part",
+     "t": 106.56,
+     "hl": false
+    },
+    {
+     "w": "de",
+     "t": 106.62,
+     "hl": false
+    },
+    {
+     "w": "marché",
+     "t": 106.7,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 107.04,
+   "end": 108.12,
+   "words": [
+    {
+     "w": "mais",
+     "t": 107.04,
+     "hl": false
+    },
+    {
+     "w": "avec",
+     "t": 107.24,
+     "hl": false
+    },
+    {
+     "w": "l'onglet",
+     "t": 107.78,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 108.12,
+   "end": 108.82,
+   "words": [
+    {
+     "w": "AI",
+     "t": 108.12,
+     "hl": true
+    },
+    {
+     "w": "Performance",
+     "t": 108.32,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "start": 108.82,
+   "end": 109.72,
+   "words": [
+    {
+     "w": "vous",
+     "t": 108.82,
+     "hl": false
+    },
+    {
+     "w": "avez",
+     "t": 109.28,
+     "hl": false
+    },
+    {
+     "w": "entre",
+     "t": 109.48,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 109.72,
+   "end": 110.96,
+   "words": [
+    {
+     "w": "les",
+     "t": 109.72,
+     "hl": false
+    },
+    {
+     "w": "mains",
+     "t": 109.92,
+     "hl": false
+    },
+    {
+     "w": "une",
+     "t": 110.08,
+     "hl": false
+    },
+    {
+     "w": "pépite",
+     "t": 110.3,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "start": 111.06,
+   "end": 112.14,
+   "words": [
+    {
+     "w": "Microsoft",
+     "t": 111.06,
+     "hl": false
+    },
+    {
+     "w": "y",
+     "t": 111.46,
+     "hl": false
+    },
+    {
+     "w": "affiche",
+     "t": 111.8,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 112.14,
+   "end": 113.22,
+   "words": [
+    {
+     "w": "les",
+     "t": 112.14,
+     "hl": false
+    },
+    {
+     "w": "Grounding",
+     "t": 112.38,
+     "hl": true
+    },
+    {
+     "w": "Queries",
+     "t": 112.72,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "start": 113.22,
+   "end": 113.86,
+   "words": [
+    {
+     "w": "c'est-à-dire",
+     "t": 113.22,
+     "hl": false
+    },
+    {
+     "w": "les",
+     "t": 113.52,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 113.86,
+   "end": 114.86,
+   "words": [
+    {
+     "w": "sous-requêtes",
+     "t": 113.86,
+     "hl": true
+    },
+    {
+     "w": "exécutées",
+     "t": 114.3,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 114.86,
+   "end": 116.02,
+   "words": [
+    {
+     "w": "par",
+     "t": 114.86,
+     "hl": false
+    },
+    {
+     "w": "l'IA",
+     "t": 115.0,
+     "hl": false
+    },
+    {
+     "w": "quand",
+     "t": 115.18,
+     "hl": false
+    },
+    {
+     "w": "elle",
+     "t": 115.66,
+     "hl": false
+    },
+    {
+     "w": "cite",
+     "t": 115.8,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 116.02,
+   "end": 117.08,
+   "words": [
+    {
+     "w": "votre",
+     "t": 116.02,
+     "hl": false
+    },
+    {
+     "w": "propre",
+     "t": 116.34,
+     "hl": false
+    },
+    {
+     "w": "site",
+     "t": 116.68,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 117.08,
+   "end": 118.1,
+   "words": [
+    {
+     "w": "Et",
+     "t": 117.08,
+     "hl": false
+    },
+    {
+     "w": "même",
+     "t": 117.26,
+     "hl": false
+    },
+    {
+     "w": "si",
+     "t": 117.36,
+     "hl": false
+    },
+    {
+     "w": "ChatGPT",
+     "t": 117.5,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "start": 118.1,
+   "end": 118.66,
+   "words": [
+    {
+     "w": "combine",
+     "t": 118.1,
+     "hl": false
+    },
+    {
+     "w": "aujourd'hui",
+     "t": 118.3,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 118.66,
+   "end": 119.4,
+   "words": [
+    {
+     "w": "son",
+     "t": 118.66,
+     "hl": false
+    },
+    {
+     "w": "propre",
+     "t": 118.76,
+     "hl": false
+    },
+    {
+     "w": "index",
+     "t": 118.94,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 119.42,
+   "end": 120.18,
+   "words": [
+    {
+     "w": "l'index",
+     "t": 119.42,
+     "hl": false
+    },
+    {
+     "w": "de",
+     "t": 119.66,
+     "hl": false
+    },
+    {
+     "w": "Google",
+     "t": 119.76,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 120.2,
+   "end": 120.88,
+   "words": [
+    {
+     "w": "celui",
+     "t": 120.2,
+     "hl": false
+    },
+    {
+     "w": "de",
+     "t": 120.4,
+     "hl": false
+    },
+    {
+     "w": "Bing",
+     "t": 120.56,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 120.88,
+   "end": 121.88,
+   "words": [
+    {
+     "w": "Bing",
+     "t": 120.88,
+     "hl": false
+    },
+    {
+     "w": "reste",
+     "t": 121.14,
+     "hl": false
+    },
+    {
+     "w": "une",
+     "t": 121.38,
+     "hl": false
+    },
+    {
+     "w": "source",
+     "t": 121.66,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 121.88,
+   "end": 122.64,
+   "words": [
+    {
+     "w": "intéressante",
+     "t": 121.88,
+     "hl": false
+    },
+    {
+     "w": "pour",
+     "t": 122.42,
+     "hl": false
+    },
+    {
+     "w": "jouer",
+     "t": 122.52,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 122.64,
+   "end": 123.42,
+   "words": [
+    {
+     "w": "le",
+     "t": 122.64,
+     "hl": false
+    },
+    {
+     "w": "rôle",
+     "t": 122.76,
+     "hl": false
+    },
+    {
+     "w": "de",
+     "t": 122.84,
+     "hl": false
+    },
+    {
+     "w": "proxy",
+     "t": 122.98,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 123.42,
+   "end": 123.9,
+   "words": [
+    {
+     "w": "de",
+     "t": 123.42,
+     "hl": false
+    },
+    {
+     "w": "radar",
+     "t": 123.58,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "start": 123.9,
+   "end": 124.8,
+   "words": [
+    {
+     "w": "pour",
+     "t": 123.9,
+     "hl": false
+    },
+    {
+     "w": "voir",
+     "t": 124.0,
+     "hl": false
+    },
+    {
+     "w": "sur",
+     "t": 124.22,
+     "hl": false
+    },
+    {
+     "w": "quels",
+     "t": 124.56,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 124.8,
+   "end": 125.64,
+   "words": [
+    {
+     "w": "sujets",
+     "t": 124.8,
+     "hl": true
+    },
+    {
+     "w": "les",
+     "t": 125.1,
+     "hl": false
+    },
+    {
+     "w": "IA",
+     "t": 125.3,
+     "hl": false
+    },
+    {
+     "w": "viennent",
+     "t": 125.5,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 125.64,
+   "end": 126.12,
+   "words": [
+    {
+     "w": "vous",
+     "t": 125.64,
+     "hl": false
+    },
+    {
+     "w": "chercher",
+     "t": 125.82,
+     "hl": false
+    }
+   ]
+  }
+ ],
+ "style": {
+  "captions": "surlignage",
+  "size": 66,
+  "x": 0.5,
+  "y": 0.755,
+  "green": "#2EBE9B",
+  "box": "#117D67",
+  "maxw": 860
+ },
+ "hook": {
+  "enabled": true,
+  "text": "Bing : 5 % de part de marché…\net une *pépite* pour l'IA",
+  "start": 0.0,
+  "end": 3.4,
+  "x": 0.5,
+  "y": 0.2,
+  "size": 60
+ },
+ "logo": {
+  "enabled": true,
+  "x": 0.5,
+  "y": 0.072,
+  "scale": 1.0
+ },
+ "thumb": {
+  "text": "La *pépite* cachée\nde Bing",
+  "t": 123.21,
+  "blur": 9,
+  "dim": 0.5,
+  "x": 0.5,
+  "y": 0.5,
+  "size": 118
+ },
+ "outro": {
+  "enabled": true,
+  "duration": 2.5
+ },
+ "audio": {
+  "xfade": 0.12
+ }
+}

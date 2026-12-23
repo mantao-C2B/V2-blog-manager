@@ -1,0 +1,486 @@
+{
+ "brand": "llm-monitor",
+ "slug": "LLM-Monitor_Prompts-ChatGPT",
+ "title": "Shorts · Les prompts de vos clients",
+ "subtitle": "10 shorts verticaux tirés de la vidéo « Les prompts de vos clients »",
+ "source": "../_sources/llm-shorts-prompts/raw.mp4",
+ "canvas": {
+  "w": 1080,
+  "h": 1920,
+  "fps": 30
+ },
+ "footage": {
+  "w": 1440,
+  "h": 1920
+ },
+ "keywords": [
+  "chatgpt",
+  "gemini",
+  "claude",
+  "perplexity",
+  "llm",
+  "monitor",
+  "prompts",
+  "fuyez",
+  "seo",
+  "mots-clés",
+  "robots",
+  "contextes",
+  "coulisses",
+  "sous-requêtes",
+  "query",
+  "fan-out",
+  "pépite",
+  "grounding",
+  "queries",
+  "radar",
+  "35",
+  "caractères",
+  "poids",
+  "logs",
+  "cloudflare",
+  "500",
+  "reddit",
+  "commerciaux",
+  "persona",
+  "150",
+  "3",
+  "niveaux",
+  "confrontation",
+  "voix",
+  "bêta",
+  "redoutable",
+  "génératif",
+  "sujets",
+  "chauds",
+  "concurrents",
+  "performance",
+  "overviews",
+  "console",
+  "portfolio",
+  "prompt",
+  "financier",
+  "opérationnel"
+ ],
+ "bound": [
+  [
+   "LLM",
+   "Monitor"
+  ],
+  [
+   "Bing",
+   "Webmaster"
+  ],
+  [
+   "Webmaster",
+   "Tools"
+  ],
+  [
+   "Search",
+   "Console"
+  ],
+  [
+   "AI",
+   "Overviews"
+  ],
+  [
+   "AI",
+   "Performance"
+  ],
+  [
+   "Query",
+   "Fan-Out"
+  ],
+  [
+   "Grounding",
+   "Queries"
+  ],
+  [
+   "Topic",
+   "Portfolio"
+  ],
+  [
+   "directeur",
+   "financier"
+  ],
+  [
+   "responsable",
+   "opérationnel"
+  ],
+  [
+   "50",
+   "à"
+  ],
+  [
+   "à",
+   "150"
+  ],
+  [
+   "35",
+   "caractères"
+  ],
+  [
+   "sous-requêtes",
+   "générées"
+  ],
+  [
+   "part",
+   "de"
+  ],
+  [
+   "de",
+   "voix"
+  ],
+  [
+   "prompt",
+   "volumes"
+  ],
+  [
+   "Google",
+   "Search"
+  ]
+ ],
+ "max_chars": 24,
+ "caption_style": "surlignage",
+ "caption_size": 66,
+ "caption_y": 0.755,
+ "corrections": [
+  [
+   21.18,
+   "Quelle",
+   "quels"
+  ],
+  [
+   21.78,
+   "prompte",
+   "prompts"
+  ],
+  [
+   20.84,
+   "c'est",
+   "c'est :",
+   "exact"
+  ],
+  [
+   24.4,
+   "postent",
+   "posent"
+  ],
+  [
+   34.0,
+   "terrains",
+   "terrain"
+  ],
+  [
+   49.98,
+   "Meilleur",
+   "« Meilleur",
+   "exact"
+  ],
+  [
+   50.38,
+   "CRM",
+   "CRM",
+   "exact"
+  ],
+  [
+   51.0,
+   "PME",
+   "PME ».",
+   "exact"
+  ],
+  [
+   51.6,
+   "Cloud",
+   "Claude"
+  ],
+  [
+   88.3,
+   "sous-requêtes",
+   "sous-requêtes",
+   "exact"
+  ],
+  [
+   89.42,
+   "Ciblées",
+   "ciblées"
+  ],
+  [
+   93.66,
+   "Fanout",
+   "Fan-Out"
+  ],
+  [
+   112.3,
+   "Grinding",
+   "Grounding"
+  ],
+  [
+   145.0,
+   "prompts",
+   "prompt"
+  ],
+  [
+   194.34,
+   "Log",
+   "logs"
+  ],
+  [
+   194.66,
+   "Server",
+   "serveur"
+  ],
+  [
+   208.4,
+   "qu'il",
+   "qui se"
+  ],
+  [
+   221.9,
+   "supports",
+   "support"
+  ],
+  [
+   228.04,
+   "pose",
+   "posent"
+  ],
+  [
+   237.34,
+   "promptes",
+   "prompts"
+  ],
+  [
+   250.98,
+   "décliner",
+   "déclinez"
+  ],
+  [
+   253.74,
+   "sensité",
+   "sans citer"
+  ],
+  [
+   191.18,
+   "impression",
+   "impressions"
+  ],
+  [
+   191.42,
+   "réelle",
+   "réelles"
+  ],
+  [
+   267.7,
+   "il",
+   "une"
+  ],
+  [
+   267.84,
+   "n'y",
+   "IA"
+  ],
+  [
+   267.96,
+   "a",
+   "ne"
+  ],
+  [
+   267.96,
+   "de",
+   ""
+  ],
+  [
+   268.06,
+   "réponse",
+   "répond"
+  ],
+  [
+   268.9,
+   "exactement",
+   "exactement pareil"
+  ],
+  [
+   271.38,
+   "ses",
+   "ces"
+  ],
+  [
+   286.64,
+   "Cloud",
+   "Claude"
+  ]
+ ],
+ "outro": {
+  "src": "assets/outro-court.mp4",
+  "duration": 2.5
+ },
+ "shorts": [
+  {
+   "id": "s01",
+   "name": "Personne n'y a accès",
+   "segments": [
+    [
+     26.32,
+     31.28
+    ],
+    [
+     6.82,
+     25.18
+    ],
+    [
+     32.12,
+     37.62
+    ]
+   ],
+   "hook": "Les prompts de vos clients ?\n*Personne* n'y a accès",
+   "title": "Ce que vos clients demandent vraiment à ChatGPT",
+   "thumb": "Si on vous promet ça :\n*fuyez*"
+  },
+  {
+   "id": "s02",
+   "name": "Le piège des mots-clés SEO",
+   "segments": [
+    [
+     41.86,
+     67.38
+    ],
+    [
+     72.84,
+     76.68
+    ]
+   ],
+   "hook": "Vos mots-clés SEO\n*ne marchent pas* sur ChatGPT",
+   "title": "Le piège des mots-clés SEO sur ChatGPT",
+   "thumb": "Oubliez vos\n*mots-clés SEO*"
+  },
+  {
+   "id": "s03",
+   "name": "Ce que l'IA cherche en coulisses",
+   "segments": [
+    [
+     77.56,
+     98.74
+    ]
+   ],
+   "hook": "ChatGPT ne cherche *jamais*\nvotre phrase entière",
+   "title": "Ce que ChatGPT cherche vraiment en coulisses",
+   "thumb": "Ce que ChatGPT\ncherche *en coulisses*"
+  },
+  {
+   "id": "s04",
+   "name": "La pépite cachée de Bing",
+   "segments": [
+    [
+     103.5,
+     126.04
+    ]
+   ],
+   "hook": "Bing : 5 % de part de marché…\net une *pépite* pour l'IA",
+   "title": "La pépite cachée de Bing pour suivre l'IA",
+   "thumb": "La *pépite* cachée\nde Bing"
+  },
+  {
+   "id": "s05",
+   "name": "Le filtre Search Console",
+   "segments": [
+    [
+     179.42,
+     191.82
+    ],
+    [
+     127.1,
+     139.56
+    ]
+   ],
+   "hook": "Le filtre Search Console\n*à activer* tout de suite",
+   "title": "2 astuces Search Console pour l'ère de ChatGPT",
+   "thumb": "Le filtre des\n*35 caractères*"
+  },
+  {
+   "id": "s06",
+   "name": "Les volumes de prompts",
+   "segments": [
+    [
+     143.54,
+     153.76
+    ],
+    [
+     192.48,
+     204.64
+    ]
+   ],
+   "hook": "Les « volumes de prompts » ?\n*Ça n'existe pas*",
+   "title": "Les volumes de prompts n'existent pas : mesurez plutôt ça",
+   "thumb": "Volume de prompts :\n*l'illusion*"
+  },
+  {
+   "id": "s07",
+   "name": "Le nouvel outil de Bing",
+   "segments": [
+    [
+     141.18,
+     143.54
+    ],
+    [
+     156.62,
+     177.88
+    ]
+   ],
+   "hook": "Le nouvel outil de Bing\nencore en *bêta*",
+   "title": "Topic Portfolio : le nouvel outil de Bing pour l'IA",
+   "thumb": "Le nouvel outil\n*bêta* de Bing"
+  },
+  {
+   "id": "s08",
+   "name": "Vos commerciaux ont la réponse",
+   "segments": [
+    [
+     223.5,
+     230.76
+    ],
+    [
+     204.72,
+     223.22
+    ]
+   ],
+   "hook": "Vos commerciaux connaissent\n*déjà* vos prompts",
+   "title": "Vos meilleurs prompts sont dans vos appels commerciaux",
+   "thumb": "Vos commerciaux ont\n*la réponse*"
+  },
+  {
+   "id": "s09",
+   "name": "Même question, autres marques",
+   "segments": [
+    [
+     243.24,
+     250.06
+    ],
+    [
+     233.66,
+     243.18
+    ],
+    [
+     282.38,
+     290.0
+    ]
+   ],
+   "hook": "Même question,\n*pas les mêmes marques*",
+   "title": "ChatGPT ne recommande pas la même marque à tout le monde",
+   "thumb": "Même question,\n*autres marques*"
+  },
+  {
+   "id": "s10",
+   "name": "Les 3 questions à tester",
+   "segments": [
+    [
+     250.18,
+     276.44
+    ]
+   ],
+   "hook": "Les *3 questions* à tester\nsur votre marque",
+   "title": "3 questions à poser à ChatGPT sur votre marque",
+   "thumb": "*3 questions*\nà tester"
+  }
+ ]
+}

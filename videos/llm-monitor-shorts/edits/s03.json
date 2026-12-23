@@ -1,0 +1,630 @@
+{
+ "version": 2,
+ "id": "s03",
+ "name": "Ce que l'IA cherche en coulisses",
+ "title": "Ce que ChatGPT cherche vraiment en coulisses",
+ "canvas": {
+  "w": 1080,
+  "h": 1920,
+  "fps": 30
+ },
+ "footage": {
+  "t0": 76.54,
+  "t1": 99.76,
+  "w": 1440,
+  "h": 1920
+ },
+ "segments": [
+  {
+   "in": 77.54,
+   "out": 85.86,
+   "zoom": 1.0,
+   "push": 0.02,
+   "fx": 50.0,
+   "fy": 45.1,
+   "dx": 0
+  },
+  {
+   "in": 85.86,
+   "out": 94.27,
+   "zoom": 1.08,
+   "push": 0.015,
+   "fx": 50.0,
+   "fy": 45.1,
+   "dx": 0
+  },
+  {
+   "in": 94.27,
+   "out": 95.27,
+   "zoom": 1.14,
+   "push": 0.025,
+   "fx": 50.0,
+   "fy": 32.7,
+   "dx": 0
+  },
+  {
+   "in": 95.27,
+   "out": 97.9,
+   "zoom": 1.0,
+   "push": 0.035,
+   "fx": 50.0,
+   "fy": 32.3,
+   "dx": 0
+  },
+  {
+   "in": 97.9,
+   "out": 98.76,
+   "zoom": 1.14,
+   "push": 0.025,
+   "fx": 50.0,
+   "fy": 30.3,
+   "dx": 0
+  }
+ ],
+ "captions": [
+  {
+   "start": 77.56,
+   "end": 78.58,
+   "words": [
+    {
+     "w": "Regardez",
+     "t": 77.56,
+     "hl": false
+    },
+    {
+     "w": "ce",
+     "t": 78.1,
+     "hl": false
+    },
+    {
+     "w": "que",
+     "t": 78.32,
+     "hl": false
+    },
+    {
+     "w": "l'IA",
+     "t": 78.44,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 78.58,
+   "end": 79.38,
+   "words": [
+    {
+     "w": "cherche",
+     "t": 78.58,
+     "hl": false
+    },
+    {
+     "w": "elle-même",
+     "t": 78.9,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 79.38,
+   "end": 80.52,
+   "words": [
+    {
+     "w": "sur",
+     "t": 79.38,
+     "hl": false
+    },
+    {
+     "w": "le",
+     "t": 79.56,
+     "hl": false
+    },
+    {
+     "w": "web",
+     "t": 79.64,
+     "hl": false
+    },
+    {
+     "w": "en",
+     "t": 79.82,
+     "hl": false
+    },
+    {
+     "w": "coulisses",
+     "t": 80.0,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "start": 80.54,
+   "end": 81.1,
+   "words": [
+    {
+     "w": "Quand",
+     "t": 80.54,
+     "hl": false
+    },
+    {
+     "w": "un",
+     "t": 80.68,
+     "hl": false
+    },
+    {
+     "w": "client",
+     "t": 80.78,
+     "hl": false
+    },
+    {
+     "w": "va",
+     "t": 81.0,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 81.1,
+   "end": 81.76,
+   "words": [
+    {
+     "w": "poser",
+     "t": 81.1,
+     "hl": false
+    },
+    {
+     "w": "une",
+     "t": 81.32,
+     "hl": false
+    },
+    {
+     "w": "question",
+     "t": 81.4,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 81.76,
+   "end": 83.04,
+   "words": [
+    {
+     "w": "à",
+     "t": 81.76,
+     "hl": false
+    },
+    {
+     "w": "ChatGPT",
+     "t": 82.0,
+     "hl": true
+    },
+    {
+     "w": "ou",
+     "t": 82.5,
+     "hl": false
+    },
+    {
+     "w": "Gemini",
+     "t": 82.62,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "start": 83.04,
+   "end": 84.28,
+   "words": [
+    {
+     "w": "l'IA",
+     "t": 83.04,
+     "hl": false
+    },
+    {
+     "w": "ne",
+     "t": 83.7,
+     "hl": false
+    },
+    {
+     "w": "cherche",
+     "t": 83.86,
+     "hl": false
+    },
+    {
+     "w": "pas",
+     "t": 84.08,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 84.28,
+   "end": 85.24,
+   "words": [
+    {
+     "w": "toute",
+     "t": 84.28,
+     "hl": false
+    },
+    {
+     "w": "la",
+     "t": 84.56,
+     "hl": false
+    },
+    {
+     "w": "phrase",
+     "t": 84.76,
+     "hl": false
+    },
+    {
+     "w": "sur",
+     "t": 84.96,
+     "hl": false
+    },
+    {
+     "w": "un",
+     "t": 85.14,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 85.24,
+   "end": 85.96,
+   "words": [
+    {
+     "w": "moteur",
+     "t": 85.24,
+     "hl": false
+    },
+    {
+     "w": "de",
+     "t": 85.46,
+     "hl": false
+    },
+    {
+     "w": "recherche",
+     "t": 85.5,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 85.96,
+   "end": 86.46,
+   "words": [
+    {
+     "w": "Elle",
+     "t": 85.96,
+     "hl": false
+    },
+    {
+     "w": "découpe",
+     "t": 86.08,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 86.46,
+   "end": 88.02,
+   "words": [
+    {
+     "w": "la",
+     "t": 86.46,
+     "hl": false
+    },
+    {
+     "w": "demande",
+     "t": 86.7,
+     "hl": false
+    },
+    {
+     "w": "en",
+     "t": 87.0,
+     "hl": false
+    },
+    {
+     "w": "4",
+     "t": 87.28,
+     "hl": false
+    },
+    {
+     "w": "ou",
+     "t": 87.52,
+     "hl": false
+    },
+    {
+     "w": "5",
+     "t": 87.78,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 88.02,
+   "end": 89.12,
+   "words": [
+    {
+     "w": "petites",
+     "t": 88.02,
+     "hl": false
+    },
+    {
+     "w": "sous-requêtes",
+     "t": 88.44,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "start": 89.42,
+   "end": 90.42,
+   "words": [
+    {
+     "w": "ciblées",
+     "t": 89.42,
+     "hl": false
+    },
+    {
+     "w": "pour",
+     "t": 89.54,
+     "hl": false
+    },
+    {
+     "w": "vérifier",
+     "t": 90.02,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 90.42,
+   "end": 91.4,
+   "words": [
+    {
+     "w": "les",
+     "t": 90.42,
+     "hl": false
+    },
+    {
+     "w": "comparatifs",
+     "t": 90.66,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 91.4,
+   "end": 92.04,
+   "words": [
+    {
+     "w": "les",
+     "t": 91.4,
+     "hl": false
+    },
+    {
+     "w": "prix",
+     "t": 91.66,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 92.04,
+   "end": 92.54,
+   "words": [
+    {
+     "w": "les",
+     "t": 92.04,
+     "hl": false
+    },
+    {
+     "w": "avis",
+     "t": 92.2,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 92.54,
+   "end": 93.04,
+   "words": [
+    {
+     "w": "C'est",
+     "t": 92.54,
+     "hl": false
+    },
+    {
+     "w": "ce",
+     "t": 92.74,
+     "hl": false
+    },
+    {
+     "w": "qu'on",
+     "t": 92.8,
+     "hl": false
+    },
+    {
+     "w": "appelle",
+     "t": 92.88,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 93.04,
+   "end": 94.18,
+   "words": [
+    {
+     "w": "le",
+     "t": 93.04,
+     "hl": false
+    },
+    {
+     "w": "Query",
+     "t": 93.52,
+     "hl": true
+    },
+    {
+     "w": "Fan-Out",
+     "t": 93.66,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "start": 94.18,
+   "end": 95.1,
+   "words": [
+    {
+     "w": "Sur",
+     "t": 94.18,
+     "hl": false
+    },
+    {
+     "w": "LLM",
+     "t": 94.42,
+     "hl": true
+    },
+    {
+     "w": "Monitor",
+     "t": 94.74,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "start": 95.16,
+   "end": 95.74,
+   "words": [
+    {
+     "w": "vous",
+     "t": 95.16,
+     "hl": false
+    },
+    {
+     "w": "voyez",
+     "t": 95.32,
+     "hl": false
+    },
+    {
+     "w": "d'ailleurs",
+     "t": 95.52,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 95.74,
+   "end": 96.5,
+   "words": [
+    {
+     "w": "directement",
+     "t": 95.74,
+     "hl": false
+    },
+    {
+     "w": "ces",
+     "t": 96.22,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 96.5,
+   "end": 97.38,
+   "words": [
+    {
+     "w": "sous-requêtes",
+     "t": 96.5,
+     "hl": true
+    },
+    {
+     "w": "générées",
+     "t": 96.88,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "start": 97.38,
+   "end": 98.22,
+   "words": [
+    {
+     "w": "par",
+     "t": 97.38,
+     "hl": false
+    },
+    {
+     "w": "l'IA",
+     "t": 97.5,
+     "hl": false
+    },
+    {
+     "w": "et",
+     "t": 97.68,
+     "hl": false
+    },
+    {
+     "w": "les",
+     "t": 97.9,
+     "hl": false
+    },
+    {
+     "w": "sources",
+     "t": 98.04,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 98.22,
+   "end": 98.76,
+   "words": [
+    {
+     "w": "utilisées",
+     "t": 98.22,
+     "hl": false
+    }
+   ]
+  }
+ ],
+ "style": {
+  "captions": "surlignage",
+  "size": 66,
+  "x": 0.5,
+  "y": 0.755,
+  "green": "#2EBE9B",
+  "box": "#117D67",
+  "maxw": 860
+ },
+ "hook": {
+  "enabled": true,
+  "text": "ChatGPT ne cherche *jamais*\nvotre phrase entière",
+  "start": 0.0,
+  "end": 3.4,
+  "x": 0.5,
+  "y": 0.2,
+  "size": 60
+ },
+ "logo": {
+  "enabled": true,
+  "x": 0.5,
+  "y": 0.072,
+  "scale": 1.0
+ },
+ "thumb": {
+  "text": "Ce que ChatGPT\ncherche *en coulisses*",
+  "t": 90.06,
+  "blur": 9,
+  "dim": 0.5,
+  "x": 0.5,
+  "y": 0.5,
+  "size": 118
+ },
+ "outro": {
+  "enabled": true,
+  "duration": 2.5
+ },
+ "audio": {
+  "xfade": 0.12
+ }
+}
