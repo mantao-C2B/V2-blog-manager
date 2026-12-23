@@ -314,7 +314,7 @@ __DEMO_CSS__
   let ORIGIN = {};              // id -> original edit (from edits.json)
   const SAVED = {};             // id -> edit being worked on
   const READ = {};              // id -> true once the saved version was read (or none exists)
-  let cur = null, edit = null, M = null;
+  let cur = null, edit = null, M = null, mediaFor = null;
   let db = null, canWrite = false, saveTimer = null, saving = false, pendingSave = null;
 
   const $ = (id) => document.getElementById(id);
@@ -520,7 +520,7 @@ __DEMO_CSS__
     if (pendingFrames.has(key)) return pendingFrames.get(key);
     const id = cur;
     const p = (grabChain = grabChain.then(async () => {
-      if (id !== cur || !vGrab.src) throw new Error("stale");
+      if (id !== cur || mediaFor !== cur) throw new Error("stale");
       if (vGrab.readyState < 1) await new Promise((r) => vGrab.addEventListener("loadedmetadata", r, { once: true }));
       await waitSeek(vGrab, t - T0());
       const bmp = await createImageBitmap(vGrab);
@@ -608,7 +608,7 @@ __DEMO_CSS__
     updateTime();
   }
   function play() {
-    if (!M || vFoot.readyState < 2) return;
+    if (!M || mediaFor !== cur || vFoot.readyState < 2) return;
     if (T >= M.total - 0.05) seek(0);
     playing = true; $("play-icon").setAttribute("d", "M6 4h4v16H6zM14 4h4v16h-4z"); $("btn-play").setAttribute("aria-label", "Pause");
     vFoot.muted = false; vOutro.muted = false;
@@ -977,11 +977,13 @@ __DEMO_CSS__
     try { localStorage.setItem("shorts-current", id); } catch (e) { /* private mode */ }
     if (db) readSaved(id);
     const token = ++loadToken;
+    mediaFor = null;
+    [vFoot, vGrab].forEach((v) => { v.removeAttribute("src"); v.load(); });
     try {
       const blob = await fetchBlob("media/" + id + ".mp4", (p) => { if (token === loadToken) $("loading").textContent = "Chargement de la vidéo… " + Math.round(100 * p) + " %"; });
       if (token !== loadToken) return;
       const url = URL.createObjectURL(blob);
-      vFoot.src = url; vGrab.src = url;
+      vFoot.src = url; vGrab.src = url; mediaFor = id;
       prepareStills(); renderThumb();
     } catch (e) { if (token === loadToken) $("loading").textContent = "La vidéo n'a pas pu être chargée. Rechargez la page."; }
   }
@@ -1124,25 +1126,30 @@ __DEMO_CSS__
   /* ---------------------------------------------------------------- automation hook (thumbnail renders) */
   window.__shorts = {
     select: (id) => selectShort(id),
-    ready: () => vFoot.readyState >= 2 && !!M,
+    ready: () => mediaFor === cur && vFoot.readyState >= 2 && !!M,
     thumbPNG: async () => { const bmp = await grabFrame(edit.thumb.t); const cv = document.createElement("canvas"); cv.width = W; cv.height = H; drawThumb(cv.getContext("2d"), bmp); return cv.toDataURL("image/png"); },
     frame: async (t) => { seek(t); await waitSeek(vFoot, srcAt(T) ? srcAt(T).src - T0() : 0); const c = srcAt(T); if (c && c.c.still != null) await grabFrame(c.c.still); drawFrame(vctx, T, vFoot, vOutro, false); return view.toDataURL("image/jpeg", 0.85); },
   };
 
   /* ---------------------------------------------------------------- boot */
-  (async function boot() {
+  const HOT = window.claude && window.claude.hot;
+  if (HOT && HOT.snapshot) HOT.snapshot(() => ({ cur, saved: SAVED }));
+  async function boot(hot) {
+    if (hot && hot.saved) Object.assign(SAVED, hot.saved);
     try {
       const r = await fetch("edits.json"); if (!r.ok) throw new Error("edits.json " + r.status);
       const list = await r.json(); list.forEach((e) => (ORIGIN[e.id] = e));
     } catch (e) { $("loading").textContent = "Les montages n'ont pas pu être chargés. Rechargez la page."; return; }
     let first = CONFIG.shorts[0].id;
     try { const s = localStorage.getItem("shorts-current"); if (s && ORIGIN[s]) first = s; } catch (e) { /* private mode */ }
+    if (hot && hot.cur && ORIGIN[hot.cur]) first = hot.cur;
     if (location.hash && ORIGIN[location.hash.slice(1)]) first = location.hash.slice(1);
     fetchBlob("media/outro.mp4").then((b) => { vOutro.src = URL.createObjectURL(b); }, () => {});
     await selectShort(first);
     if (document.fonts) Promise.all(["700 70px 'IS Canvas'", "600 60px 'Sora Canvas'", "700 100px 'Sora Canvas'"].map((f) => document.fonts.load(f))).then(() => { requestDraw(); renderThumb(); }, () => {});
     initStore();
-  })();
+  }
+  if (HOT && HOT.ready) HOT.ready(boot); else boot((HOT && HOT.data) || {});
 }
 </script>
 </body>
