@@ -821,12 +821,12 @@
  },
  "thumb": {
   "text": "Oubliez vos\n*mots-clés SEO*",
-  "t": 55.27,
-  "blur": 9,
-  "dim": 0.5,
+  "t": 44.59,
+  "blur": 8,
+  "dim": 0.45,
   "x": 0.5,
-  "y": 0.5,
-  "size": 118
+  "y": 0.56,
+  "size": 120
  },
  "outro": {
   "enabled": true,

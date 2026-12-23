@@ -757,13 +757,13 @@
   "scale": 1.0
  },
  "thumb": {
-  "text": "Vos commerciaux ont\n*la réponse*",
-  "t": 206.29,
-  "blur": 9,
-  "dim": 0.5,
+  "text": "Vos commerciaux\nont *la réponse*",
+  "t": 227.14,
+  "blur": 8,
+  "dim": 0.45,
   "x": 0.5,
-  "y": 0.5,
-  "size": 118
+  "y": 0.56,
+  "size": 120
  },
  "outro": {
   "enabled": true,

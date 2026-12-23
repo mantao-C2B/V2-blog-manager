@@ -2,7 +2,7 @@
 
 Source : vidéo « Les prompts de vos clients » (Guillaume, LLM Monitor, 5 min). Format 9:16, 1080 × 1920.
 Chaque short se termine par l'outro LLM Monitor de 2,5 s. La musique de fond d'origine est conservée, rien n'est ajouté.
-Dans les accroches et les miniatures, les mots en **gras** sont en vert.
+Dans les accroches et les miniatures, les mots en **gras** sont en vert. Les miniatures prennent une image où l'intervenant regarde la caméra (plan large), floutée ; l'image se change dans l'interface.
 
 ## 01 · Personne n'y a accès (29 s + outro)
 
@@ -24,7 +24,7 @@ Dans les accroches et les miniatures, les mots en **gras** sont en vert.
 
 - **Titre de publication** : Ce que ChatGPT cherche vraiment en coulisses
 - **Accroche à l'écran** : ChatGPT ne cherche **jamais** / votre phrase entière
-- **Texte de la miniature** : Ce que ChatGPT / cherche **en coulisses**
+- **Texte de la miniature** : Ce que ChatGPT / cherche / **en coulisses**
 - **Premiers mots** : « Regardez ce que l'IA cherche elle-même… »
 - **Passages repris** : 1:17,6 → 1:38,7
 
@@ -32,7 +32,7 @@ Dans les accroches et les miniatures, les mots en **gras** sont en vert.
 
 - **Titre de publication** : La pépite cachée de Bing pour suivre l'IA
 - **Accroche à l'écran** : Bing : 5 % de part de marché… / et une **pépite** pour l'IA
-- **Texte de la miniature** : La **pépite** cachée / de Bing
+- **Texte de la miniature** : La **pépite** / cachée de Bing
 - **Premiers mots** : « Bing Webmaster Tools Alors oui… »
 - **Passages repris** : 1:43,5 → 2:06,0
 
@@ -64,7 +64,7 @@ Dans les accroches et les miniatures, les mots en **gras** sont en vert.
 
 - **Titre de publication** : Vos meilleurs prompts sont dans vos appels commerciaux
 - **Accroche à l'écran** : Vos commerciaux connaissent / **déjà** vos prompts
-- **Texte de la miniature** : Vos commerciaux ont / **la réponse**
+- **Texte de la miniature** : Vos commerciaux / ont **la réponse**
 - **Premiers mots** : « Une objection un comparatif que vos… »
 - **Passages repris** : 3:43,5 → 3:50,8, 3:24,7 → 3:43,2
 

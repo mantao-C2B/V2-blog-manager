@@ -744,12 +744,12 @@
  },
  "thumb": {
   "text": "Même question,\n*autres marques*",
-  "t": 283.91,
-  "blur": 9,
-  "dim": 0.5,
+  "t": 236.26,
+  "blur": 8,
+  "dim": 0.45,
   "x": 0.5,
-  "y": 0.5,
-  "size": 118
+  "y": 0.56,
+  "size": 120
  },
  "outro": {
   "enabled": true,

@@ -784,12 +784,12 @@
  },
  "thumb": {
   "text": "Le filtre des\n*35 caractères*",
-  "t": 180.43,
-  "blur": 9,
-  "dim": 0.5,
+  "t": 131.57,
+  "blur": 8,
+  "dim": 0.45,
   "x": 0.5,
-  "y": 0.5,
-  "size": 118
+  "y": 0.56,
+  "size": 120
  },
  "outro": {
   "enabled": true,

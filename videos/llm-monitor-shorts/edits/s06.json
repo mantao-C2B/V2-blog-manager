@@ -716,12 +716,12 @@
  },
  "thumb": {
   "text": "Volume de prompts :\n*l'illusion*",
-  "t": 151.09,
-  "blur": 9,
-  "dim": 0.5,
+  "t": 201.82,
+  "blur": 8,
+  "dim": 0.45,
   "x": 0.5,
-  "y": 0.5,
-  "size": 118
+  "y": 0.56,
+  "size": 120
  },
  "outro": {
   "enabled": true,

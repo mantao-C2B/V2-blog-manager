@@ -211,9 +211,10 @@ def make_edit(short, ws):
     t0 = max(0.0, min(p[0] for p in passages) - 1.0)
     t1 = min(SRC_DUR - 0.05, max(p[1] for p in passages) + 1.0)
     first_len = passages[0][1] - passages[0][0]
-    # thumbnail frame: middle of the longest close shot, else of the first clip
-    close = [s for s in segs if s["push"] in (0.02, 0.015) and "still" not in s]
-    pick = max(close, key=lambda s: s["out"] - s["in"]) if close else segs[0]
+    # thumbnail frame: the speaker facing the camera (wide angle), middle of the longest such clip
+    front = [s for s in segs if "still" not in s and shot_at((s["in"] + s["out"]) / 2).get("fh", 0.3) < 0.36]
+    pool = front or [s for s in segs if "still" not in s] or segs
+    pick = max(pool, key=lambda s: s["out"] - s["in"])
     st = {"captions": P.get("caption_style", "surlignage"), "size": P.get("caption_size", 68), "x": 0.5,
           "y": P.get("caption_y", 0.655), "green": BRAND["text_color"], "box": BRAND["box_color"], "maxw": 860}
     return {
@@ -226,8 +227,8 @@ def make_edit(short, ws):
         "hook": {"enabled": True, "text": short["hook"], "start": 0.0, "end": round(min(3.4, first_len - 0.1), 2),
                  "x": 0.5, "y": 0.2, "size": 60},
         "logo": {"enabled": True, "x": 0.5, "y": 0.072, "scale": 1.0},
-        "thumb": {"text": short["thumb"], "t": round((pick["in"] + pick["out"]) / 2, 2), "blur": 9, "dim": 0.5,
-                  "x": 0.5, "y": 0.5, "size": 118},
+        "thumb": {"text": short["thumb"], "t": round((pick["in"] + pick["out"]) / 2, 2), "blur": 8, "dim": 0.45,
+                  "x": 0.5, "y": 0.56, "size": 120},
         "outro": {"enabled": True, "duration": P["outro"]["duration"]},
         "audio": {"xfade": 0.12},
     }

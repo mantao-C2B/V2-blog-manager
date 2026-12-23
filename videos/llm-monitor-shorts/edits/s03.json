@@ -612,13 +612,13 @@
   "scale": 1.0
  },
  "thumb": {
-  "text": "Ce que ChatGPT\ncherche *en coulisses*",
-  "t": 90.06,
-  "blur": 9,
-  "dim": 0.5,
+  "text": "Ce que ChatGPT\ncherche\n*en coulisses*",
+  "t": 96.59,
+  "blur": 8,
+  "dim": 0.45,
   "x": 0.5,
-  "y": 0.5,
-  "size": 118
+  "y": 0.56,
+  "size": 120
  },
  "outro": {
   "enabled": true,

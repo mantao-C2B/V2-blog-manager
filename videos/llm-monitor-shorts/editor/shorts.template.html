@@ -556,10 +556,15 @@ __DEMO_CSS__
     }
     ctx.fillStyle = "rgba(14,26,23," + th.dim + ")"; ctx.fillRect(0, 0, W, H);
     if (edit.logo.enabled) drawLogo(ctx, { x: 0.5, y: 0.085, scale: 1.35 }, false);
-    const size = th.size;
-    ctx.font = "700 " + size + "px " + TITLE_FONT;
-    if ("letterSpacing" in ctx) ctx.letterSpacing = (-0.025 * size).toFixed(2) + "px";
-    const rows = wrapRich(ctx, parseRich(th.text), 940);
+    // the written lines are kept: the text shrinks to fit them (down to 75 %), and only then wraps
+    const lines = parseRich(th.text);
+    let size = th.size;
+    const setFont = () => { ctx.font = "700 " + size + "px " + TITLE_FONT; if ("letterSpacing" in ctx) ctx.letterSpacing = (-0.025 * size).toFixed(2) + "px"; };
+    setFont();
+    const sp0 = ctx.measureText(" ").width;
+    const widest = Math.max(1, ...lines.map((l) => l.reduce((a, t) => a + ctx.measureText(t.w).width, 0) + sp0 * (l.length - 1)));
+    if (widest > 940) { size = Math.max(Math.round(0.75 * th.size), Math.floor(th.size * 930 / widest)); setFont(); }
+    const rows = wrapRich(ctx, lines, 940);
     const space = ctx.measureText(" ").width, lh = 1.14 * size, padX = 0.16 * size;
     const y0 = th.y * H - rows.length * lh / 2;
     ctx.textBaseline = "middle";

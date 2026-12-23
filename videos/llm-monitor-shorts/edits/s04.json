@@ -645,13 +645,13 @@
   "scale": 1.0
  },
  "thumb": {
-  "text": "La *pépite* cachée\nde Bing",
-  "t": 123.21,
-  "blur": 9,
-  "dim": 0.5,
+  "text": "La *pépite*\ncachée de Bing",
+  "t": 107.33,
+  "blur": 8,
+  "dim": 0.45,
   "x": 0.5,
-  "y": 0.5,
-  "size": 118
+  "y": 0.56,
+  "size": 120
  },
  "outro": {
   "enabled": true,
