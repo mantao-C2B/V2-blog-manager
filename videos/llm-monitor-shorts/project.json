@@ -334,7 +334,7 @@
     ]
    ],
    "hook": "Les prompts de vos clients ?\n*Personne* n'y a accès",
-   "title": "Ce que vos clients demandent vraiment à ChatGPT",
+   "title": "ChatGPT : personne ne voit les prompts de vos clients",
    "thumb": "Si on vous\npromet ça :\n*fuyez*"
   },
   {
@@ -351,7 +351,7 @@
     ]
    ],
    "hook": "Vos mots-clés SEO\n*ne marchent pas* sur ChatGPT",
-   "title": "Le piège des mots-clés SEO sur ChatGPT",
+   "title": "SEO sur ChatGPT : le piège des mots-clés à éviter",
    "thumb": "Oubliez vos\n*mots-clés SEO*"
   },
   {
@@ -364,7 +364,7 @@
     ]
    ],
    "hook": "ChatGPT ne cherche *jamais*\nvotre phrase entière",
-   "title": "Ce que ChatGPT cherche vraiment en coulisses",
+   "title": "Query Fan-Out : ce que ChatGPT cherche vraiment",
    "thumb": "Ce que ChatGPT\ncherche\n*en coulisses*"
   },
   {
@@ -377,7 +377,7 @@
     ]
    ],
    "hook": "Bing : 5 % de part de marché…\net une *pépite* pour l'IA",
-   "title": "La pépite cachée de Bing pour suivre l'IA",
+   "title": "Bing Webmaster Tools : la pépite gratuite pour l'IA",
    "thumb": "La *pépite*\ncachée de Bing"
   },
   {
@@ -394,7 +394,7 @@
     ]
    ],
    "hook": "Le filtre Search Console\n*à activer* tout de suite",
-   "title": "2 astuces Search Console pour l'ère de ChatGPT",
+   "title": "Google Search Console : le filtre qui révèle les requêtes IA",
    "thumb": "Le filtre des\n*35 caractères*"
   },
   {
@@ -411,7 +411,7 @@
     ]
    ],
    "hook": "Les « volumes de prompts » ?\n*Ça n'existe pas*",
-   "title": "Les volumes de prompts n'existent pas : mesurez plutôt ça",
+   "title": "Volume de prompts ChatGPT : pourquoi ça n'existe pas",
    "thumb": "Volume de prompts :\n*l'illusion*"
   },
   {
@@ -428,7 +428,7 @@
     ]
    ],
    "hook": "Le nouvel outil de Bing\nencore en *bêta*",
-   "title": "Topic Portfolio : le nouvel outil de Bing pour l'IA",
+   "title": "Bing Topic Portfolio : le nouvel outil SEO pour l'IA",
    "thumb": "Le nouvel outil\n*bêta* de Bing"
   },
   {
@@ -445,7 +445,7 @@
     ]
    ],
    "hook": "Vos commerciaux connaissent\n*déjà* vos prompts",
-   "title": "Vos meilleurs prompts sont dans vos appels commerciaux",
+   "title": "Prompts ChatGPT : la réponse est chez vos commerciaux",
    "thumb": "Vos commerciaux\nont *la réponse*"
   },
   {
@@ -479,7 +479,7 @@
     ]
    ],
    "hook": "Les *3 questions* à tester\nsur votre marque",
-   "title": "3 questions à poser à ChatGPT sur votre marque",
+   "title": "3 prompts à tester sur ChatGPT pour votre marque",
    "thumb": "*3 questions*\nà tester"
   }
  ]

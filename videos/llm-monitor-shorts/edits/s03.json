@@ -2,7 +2,7 @@
  "version": 2,
  "id": "s03",
  "name": "Ce que l'IA cherche en coulisses",
- "title": "Ce que ChatGPT cherche vraiment en coulisses",
+ "title": "Query Fan-Out : ce que ChatGPT cherche vraiment",
  "canvas": {
   "w": 1080,
   "h": 1920,

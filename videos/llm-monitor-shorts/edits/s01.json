@@ -2,7 +2,7 @@
  "version": 2,
  "id": "s01",
  "name": "Personne n'y a accès",
- "title": "Ce que vos clients demandent vraiment à ChatGPT",
+ "title": "ChatGPT : personne ne voit les prompts de vos clients",
  "canvas": {
   "w": 1080,
   "h": 1920,
